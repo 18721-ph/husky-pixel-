@@ -39,7 +39,7 @@ class Settings:
     idle_reactions: bool = True
     environment_frequency: int = 50
     semantic_avoidance: bool = True
-    icon_parkour: bool = True
+    icon_parkour: bool = False  # Retained for old settings files; unsupported paths removed.
     organization_enabled: bool = True
     organization_probability: int = 50
     organization_daily_limit: int = 1

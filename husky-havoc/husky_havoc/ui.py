@@ -171,7 +171,7 @@ class DesktopSettingsDialog(InteractionSettingsDialog):
                 ("desktop_mischief", "Desktop icon mischief"), ("virtual_icon_carrying", "Virtual icon carrying"),
                 ("recycle_bin_comedy", "Recycle Bin comedy"), ("internet_watchdog", "Internet watchdog"),
                 ("battery_guardian", "Battery guardian"), ("window_exploration", "Window-edge exploration"),
-                ("semantic_avoidance", "Avoid active controls"), ("icon_parkour", "Desktop icon parkour"),
+                ("semantic_avoidance", "Avoid active controls"),
                 ("usb_reactions", "Device arrival / removal reactions"), ("idle_reactions", "Idle and return reactions"),
                 ("sound", "Sound effects")):
             control = QCheckBox(label); control.setChecked(getattr(current, key))

@@ -129,10 +129,16 @@ class CognitiveRuntimeTests(unittest.TestCase):
     def tearDown(self):self.c.shutdown()
     def advance(self,seconds):
         for _ in range(round(seconds*60)):self.c.last=time.perf_counter()-1/60;self.c.tick()
-    def test_sleep_click_clears_without_long_wake_animation(self):
+    def test_sleep_click_stays_and_explicit_move_aside_clears(self):
         c=self.c;c.start_action('sleep',True);c.interactions.request('single')
-        self.assertTrue(c.cognition.hidden);self.assertFalse(c.overlay.isVisible())
-        self.advance(.3);self.assertNotEqual(c.pet.action,'sleep');self.assertGreater(abs(c.pet.x-500),128)
+        self.assertEqual((c.pet.x,c.pet.y),(500,700))
+        self.assertFalse(c.cognition.hidden)
+        self.assertEqual(c.pet.action,'sleep')
+        c.cognition.command('Move aside')
+        self.assertFalse(c.cognition.hidden)
+        self.assertEqual((c.pet.x,c.pet.y),(500,700))
+        self.advance(.3);self.assertNotEqual(c.pet.action,'sleep');self.assertLess(abs(c.pet.x-500),20)
+        self.advance(6);self.assertGreater(abs(c.pet.x-500),128);self.assertEqual(c.pet.y,700)
         self.assertFalse(c.cognition.hidden)
     def test_unknown_full_window_hides_without_stopping(self):
         c=self.c;c.cognition.regions=[Region(Rect(0,0,1000,700),'unknown')]
@@ -160,5 +166,38 @@ class CognitiveRuntimeTests(unittest.TestCase):
         self.assertFalse(c.overlay.isVisible());self.assertTrue(c.suppressed)
         c.desktop.native_event('screen-on')
         self.assertFalse(c.suppressed);self.assertTrue(c.overlay.isVisible())
+    def test_cursor_nearby_never_creates_a_platform(self):
+        from unittest.mock import patch
+        from PySide6.QtCore import QPoint
+        c=self.c;c.start_action('idle',True)
+        with patch('husky_havoc.cognition.user32.GetForegroundWindow',return_value=0):
+            for x,y in [(500,640),(510,680),(470,700),(500,550)]*8:
+                with patch('husky_havoc.cognition.QCursor.pos',return_value=QPoint(x,y)):
+                    c.cognition.observe();self.advance(.1)
+                self.assertEqual(c.pet.y,700);self.assertFalse(c.cognition.hidden)
+                self.assertFalse(c.cognition.owns_position)
+    def test_obstruction_hides_without_repositioning(self):
+        c=self.c;before=(c.pet.x,c.pet.y)
+        c.cognition.regions=[Region(Rect(400,550,600,700),'Edit')]
+        c.cognition.relocate('protected-region')
+        self.assertTrue(c.cognition.hidden);self.assertEqual((c.pet.x,c.pet.y),before)
+        self.advance(.5);self.assertEqual((c.pet.x,c.pet.y),before)
+    def test_follow_projects_cursor_to_ground_without_teleport(self):
+        c=self.c;c.cognition.last_pointer=(850,100);c.cognition.command('Follow temporarily')
+        self.advance(.2);self.assertLess(abs(c.pet.x-500),15);self.assertEqual(c.pet.y,700)
+        self.advance(4);self.assertGreater(c.pet.x,550);self.assertEqual(c.pet.y,700)
+    def test_commands_cannot_freeze_a_character_in_air(self):
+        from husky_havoc.model import Surface
+        c=self.c;c.start_action('fall',True);c.pet.y=400
+        self.assertFalse(c.cognition.command('Sit'))
+        self.advance(.2);self.assertGreater(c.pet.y,400);self.assertEqual(c.pet.surface,Surface.AIR)
+        self.advance(2);self.assertEqual(c.pet.y,700)
+    def test_icon_parkour_removed_even_with_old_setting(self):
+        c=self.c;c.settings.icon_parkour=True
+        self.assertFalse(c.cognition.command('Desktop parkour'))
+        self.assertFalse(c.cognition.route);self.assertFalse(c.cognition.owns_position)
+    def test_bipedal_stunt_has_no_scripted_translation(self):
+        c=self.c;c.pet.vx=0;c.cognition.command('Two-legged stunt')
+        self.advance(2.5);self.assertEqual((c.pet.x,c.pet.y),(500,700))
 
 if __name__=='__main__':unittest.main()

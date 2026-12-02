@@ -25,7 +25,7 @@ class Cognition:
     @property
     def busy(self):return bool(self.route) or self.resting or self.c.clock<self.stay_until
 
-    def protection(self,include_pointer=True):
+    def protection(self,include_pointer=False):
         c=self.c;regions=list(self.regions)
         if self.foreground and (self.status!='available' or time.monotonic()-self.observed_at>20):
             rect=c.desktop.native.rect(self.foreground)

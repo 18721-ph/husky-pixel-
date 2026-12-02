@@ -33,7 +33,7 @@ class EnvironmentBehaviorController:
     def busy(self): return bool(self.current or self.steps)
 
     @property
-    def position_owned(self): return self.travel or (self.kind == 'mischief' and self.busy)
+    def position_owned(self): return self.travel
 
     def cancel(self):
         was_travel = self.position_owned
@@ -44,6 +44,9 @@ class EnvironmentBehaviorController:
         elif was_travel: self.c.physics.rescue(self.c.pet, self.c.area)
 
     def begin(self, stages, kind, targets=()):
+        floor=self.c.physics.surfaces.floor(self.c.area)
+        if any(stage.target and (abs(stage.target[1]-floor)>2 or self.c.physics.surfaces.support is not None) for stage in stages):
+            self.cancel();return
         self.steps = deque(stages[:12], maxlen=12); self.current = None
         self.deadline = self.c.clock + 50
         self.kind, self.targets = kind, list(targets)
@@ -71,7 +74,8 @@ class EnvironmentBehaviorController:
 
     def mischief(self):
         c, s = self.c, self.service
-        visible = s.visible_icons()
+        floor=c.physics.surfaces.floor(c.area)
+        visible = [i for i in s.visible_icons() if abs(s.icon_point(i)[1]-floor)<=2]
         shortcuts = [i for i in visible if not i.recycle]
         bins = [i for i in visible if i.recycle]
         if not shortcuts: return
@@ -88,7 +92,7 @@ class EnvironmentBehaviorController:
         else:
             # A short loop and a pawing substitute use approved frames only.
             x,y=point
-            stages += [Stage('walk', target=(x+35,y)),Stage('peek',1),Stage('walk',target=(x-25,y+15)),Stage('chase',2)]
+            stages += [Stage('walk', target=(x+35,y)),Stage('peek',1),Stage('walk',target=(x-25,y)),Stage('chase',2)]
         stages += [Stage('walk',target=(point[0],c.physics.surfaces.floor(c.area))),Stage('idle',1)]
         self.begin(stages, 'mischief', targets)
 
@@ -120,6 +124,8 @@ class EnvironmentBehaviorController:
         if self.current:
             stage = self.current
             if stage.target:
+                if abs(stage.target[1]-c.physics.surfaces.floor(c.area))>2 or c.physics.surfaces.support is not None:
+                    self.cancel();return
                 if c.pet.surface != Surface.BOTTOM: return
                 self.travel = True
                 x,y = stage.target
@@ -132,7 +138,7 @@ class EnvironmentBehaviorController:
                     if abs(dx)>2 and not c.request_direction(1 if dx>0 else -1): return
                     if c.pet.action != stage.action: c.start_action(stage.action)
                     step=min(distance,speed*dt)
-                    c.pet.x+=dx/distance*step; c.pet.y+=dy/distance*step
+                    c.pet.x+=dx/distance*step
                     c.pet.vx=c.pet.vy=0
                     if self.carrying: s.prop.follow(c.pet)
                     return

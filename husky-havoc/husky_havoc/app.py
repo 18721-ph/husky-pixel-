@@ -110,7 +110,7 @@ class Companion:
         self.organization_status=organize.addAction('Not checked');self.organization_status.setEnabled(False)
         for name in ('Organize Now','Preview Planned Layout','Pause Organization','Cancel Organization','Undo Last Organization','Restore Saved Layout','Exclude Selected Icon','Organization Settings'):
             organize.addAction(name,lambda checked=False,command=name:self.organization.command(command))
-        self.menu.addAction('Move aside',lambda:self.cognition.relocate('single-click'))
+        self.menu.addAction('Move aside',lambda:self.cognition.command('Move aside'))
         self.menu.addAction('Hide for 30 seconds',lambda:self.visibility.temporary_hide(30))
         self.menu.addSeparator()
         self.menu.addAction("Exit Husky Havoc", self.app.quit)
@@ -191,7 +191,7 @@ class Companion:
     def character_menu(self, x, y):
         if self.paused or self.hidden or self.suppressed: return
         menu = QMenu(self.overlay)
-        for command in ('Move aside','Go away','Sit','Stay','Lie down','Stand','Stretch','Follow temporarily','Two-legged stunt','Desktop parkour','Hide for 30 seconds'):
+        for command in ('Move aside','Go away','Sit','Stay','Lie down','Stand','Stretch','Follow temporarily','Two-legged stunt','Hide for 30 seconds'):
             action=menu.addAction(command,lambda checked=False,name=command:self.cognition.command(name))
             if command=='Two-legged stunt' and 'bipedal' not in self.library.clips:action.setEnabled(False)
         menu.addAction("Perform random stunt", lambda: self.interactions.request("double"))
@@ -292,12 +292,10 @@ class Companion:
             self.physics.jump(self.pet, 490 if self.pet.action == "backflip" else 400)
         speeds = {"walk": 45, "trot": 95, "sprint": 220, "jump": 65, "backflip": -45}
         target = speeds.get(self.pet.action, 0) * self.pet.facing
-        if self.pet.action=='bipedal' and 12<=self.controller.index<=15:
-            target=18*self.pet.size/128*self.pet.facing
-            if not self.cognition.protection().valid((self.pet.x+target*.4,self.pet.y)):target=0
         if self.motion.core.mode != 'A' and self.pet.action in ('walk', 'trot', 'sprint'):
             target *= self.pet.size / 128 * self.settings.speed
         if self.interactions.preparing_hold: target = 0
+        target = self.cognition.velocity(target)
         stationary = self.pet.surface == Surface.BOTTOM and abs(self.pet.vx) < .1 and target == 0 and not self.motion.busy
         self.accumulator = 0 if stationary else self.accumulator + dt
         while self.accumulator >= 1 / 120:

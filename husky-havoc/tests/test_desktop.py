@@ -173,6 +173,14 @@ class EnvironmentIntegrationTests(unittest.TestCase):
         e.begin([Stage('walk',target=(100,300))],'mischief',[object()])
         with patch.object(self.c.desktop,'targets_valid',return_value=False): e.advance(.016)
         self.assertFalse(e.busy); self.assertFalse(self.c.desktop.prop.isVisible())
+    def test_icon_mischief_cannot_walk_through_air(self):
+        c=self.c;e=c.desktop.controller;before=(c.pet.x,c.pet.y)
+        e.begin([Stage('walk',target=(c.pet.x+100,c.pet.y-200))],'mischief')
+        self.assertFalse(e.busy);self.assertFalse(e.position_owned)
+        self.assertEqual((c.pet.x,c.pet.y),before)
+        icon=DesktopIcon('high',Rect(100,100,140,140),False)
+        with patch.object(c.desktop,'visible_icons',return_value=[icon]):e.mischief()
+        self.assertFalse(e.busy)
 
     def test_pause_direct_input_and_hidden_abort(self):
         e=self.c.desktop.controller

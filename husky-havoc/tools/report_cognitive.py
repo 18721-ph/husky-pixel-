@@ -124,7 +124,7 @@ Launch the portable executable:
 & "C:\\Users\\user\\Desktop\\side projects\\husky-havoc\\dist\\0.5.0\\HuskyHavoc\\HuskyHavoc.exe"
 ```
 
-Single click means move aside, including while sleeping. Double/triple clicks retain stunts/zoomies. The character context menu adds Sit, Stay, Lie down, Stand, Stretch, Follow temporarily, Go away, Return to taskbar, Two-legged stunt and temporary hide. Ghost mode remains available through the tray. Sound and dragging remain off by default.
+Single click leaves the Husky in place, including while sleeping. Pointer proximity no longer triggers semantic relocation. Use the explicit Move aside menu command when needed. Double/triple clicks retain stunts/zoomies. The character context menu adds Sit, Stay, Lie down, Stand, Stretch, Follow temporarily, Go away, Return to taskbar, Two-legged stunt and temporary hide. Ghost mode remains available through the tray. Sound and dragging remain off by default.
 
 Local role/bounds-only perception avoids active controls. When no safe area is known the overlay intentionally hides while its process remains running. Desktop-awareness settings expose semantic avoidance and icon parkour.
 

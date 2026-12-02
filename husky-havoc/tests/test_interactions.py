@@ -93,8 +93,8 @@ class InteractionTests(unittest.TestCase):
     def test_clicks_sleep_and_stunt_recovery(self):
         c = self.c
         c.start_action("sleep", True); c.interactions.request("single"); self.advance(.1)
-        self.assertNotEqual(c.pet.action, "sleep")  # Single click now clears promptly, even from sleep.
-        self.assertEqual(c.cognition.move_reason, 'single-click')
+        self.assertEqual(c.pet.action, "sleep")  # Touch leaves resting behavior alone.
+        self.assertEqual(c.cognition.move_reason, '')
         self.advance(3)
         c.interactions.request("double"); self.advance(5)
         self.assertEqual(c.pet.surface, Surface.BOTTOM)

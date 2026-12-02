@@ -68,7 +68,6 @@ class InteractionController:
         if not self.c.settings.interaction or self.blocked(): return
         now = time.monotonic() if now is None else now
         self.pointer = point
-        self.c.overlay.effect = '↗'; self.c.effect_until = self.c.clock + .35
         for event in self.gestures.press(now, point): self.request(event)
         self.grab_offset = (self.c.pet.x - point[0], self.c.pet.y - point[1])
         self.preparing_hold = True
@@ -140,7 +139,7 @@ class InteractionController:
             return
         if self.blocked() or not c.settings.interaction: return
         if event == 'single':
-            c.cognition.relocate('single-click'); return
+            return  # Touch/click no longer requests relocation.
         if event in ('double','triple','play') and hasattr(c,'cognition'):
             c.cognition.stay_until=0;c.cognition.resting=False
         if event == "hold":
