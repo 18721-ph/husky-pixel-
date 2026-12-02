@@ -1,0 +1,123 @@
+{
+  "installed_products": [
+    {
+      "name": "Adobe Acrobat (64-bit)",
+      "category": "PDF"
+    },
+    {
+      "name": "Brave",
+      "category": "browser"
+    },
+    {
+      "name": "Entity Framework 6.5.0 Tools  for Visual Studio 2022",
+      "category": "editor"
+    },
+    {
+      "name": "Google Chrome",
+      "category": "browser"
+    },
+    {
+      "name": "Microsoft .NET Framework Cumulative Intellisense Pack for Visual Studio (ENU)",
+      "category": "editor"
+    },
+    {
+      "name": "Microsoft .NET SDK 10.0.401 (x64) from Visual Studio",
+      "category": "editor"
+    },
+    {
+      "name": "Microsoft ASP.NET Diagnostic Pack for Visual Studio",
+      "category": "editor"
+    },
+    {
+      "name": "Microsoft Edge",
+      "category": "browser"
+    },
+    {
+      "name": "Microsoft Edge WebView2 Runtime",
+      "category": "browser"
+    },
+    {
+      "name": "Microsoft Office Professional Plus 2016 - en-us",
+      "category": "office"
+    },
+    {
+      "name": "Microsoft Teams Meeting Add-in for Microsoft Office",
+      "category": "messaging"
+    },
+    {
+      "name": "Microsoft Visual Studio Code (User)",
+      "category": "editor"
+    },
+    {
+      "name": "Microsoft Visual Studio Installer",
+      "category": "editor"
+    },
+    {
+      "name": "Microsoft Visual Studio Setup Configuration",
+      "category": "editor"
+    },
+    {
+      "name": "Microsoft Visual Studio Setup WMI Provider",
+      "category": "editor"
+    },
+    {
+      "name": "Office 16 Click-to-Run Extensibility Component",
+      "category": "office"
+    },
+    {
+      "name": "Office 16 Click-to-Run Extensibility Component 64-bit Registration",
+      "category": "office"
+    },
+    {
+      "name": "Office 16 Click-to-Run Licensing Component",
+      "category": "office"
+    },
+    {
+      "name": "Office 16 Click-to-Run Localization Component",
+      "category": "office"
+    },
+    {
+      "name": "VLC media player",
+      "category": "media"
+    },
+    {
+      "name": "Visual Studio Community 2026",
+      "category": "editor"
+    },
+    {
+      "name": "vs_codecoveragemsi",
+      "category": "editor"
+    }
+  ],
+  "accessible_windows": [
+    {
+      "application": "chrome.exe",
+      "category": "browser",
+      "geometry": [
+        -8,
+        -8,
+        1374,
+        776
+      ],
+      "maximized": true,
+      "handle": 331690
+    },
+    {
+      "application": "brave.exe",
+      "category": "browser",
+      "geometry": [
+        0,
+        0,
+        1364,
+        775
+      ],
+      "maximized": false,
+      "handle": 262488
+    }
+  ],
+  "desktop_visible": false,
+  "taskbars": 1,
+  "scope": "Registry product labels and EnumWindows geometry only. No document titles, UI text, process command lines, or screenshots. No applications launched.",
+  "ChatGPT_browser": "Not verified: browser page content is intentionally not inspected.",
+  "Spotify": "No accessible Spotify window in this tool desktop; physical interaction unverified."
+}

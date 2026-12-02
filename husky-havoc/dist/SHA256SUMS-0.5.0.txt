@@ -1,0 +1,3 @@
+1d419e2e08c42c6fa3c6be53b244db15a4c5d464bc07a4deca3af48286dbb39e  dist/0.5.0/HuskyHavoc/HuskyHavoc.exe
+61e126ab80c1d2e267f31c74305dc0335d5db630f2855b2de333a208d1ddd1ca  dist/HuskyHavoc-0.5.0-Windows-x64.zip
+a7d82a40e59d8ea6a84a5c83e2abddb93fc65da2b6994dd5fc48fdbe826f8d23  dist/HuskyHavoc-0.5.0-Source.zip

@@ -1,0 +1,21 @@
+{
+  "scope": "Two live role/bounds-only probes; sampled child costs, not continuous companion workload. Last milliseconds may be missed. No page content queries.",
+  "probes": [
+    {
+      "application": "chrome.exe",
+      "status": "available",
+      "elapsed_seconds": 3.255569899978582,
+      "sampled_peak_child_rss_mib": 83.80859375,
+      "sampled_child_cpu_seconds": 1.390625,
+      "samples": 56
+    },
+    {
+      "application": "brave.exe",
+      "status": "available",
+      "elapsed_seconds": 1.6634030000423081,
+      "sampled_peak_child_rss_mib": 79.4921875,
+      "sampled_child_cpu_seconds": 1.375,
+      "samples": 45
+    }
+  ]
+}

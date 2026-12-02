@@ -1,0 +1,3 @@
+f0c517fda0e05e4c789cc065222eec9c4e1b24b0a1a54035ba6ff67a78d27215  dist/HuskyHavoc/HuskyHavoc.exe
+f10949b7541f8a3cbfdc029b386022cefce8785359d8c2622bb1224ded1f2901  dist/HuskyHavoc-Windows-x64.zip
+4f35669ffdf539588aef6e125c144f4b13263ccbd5ee19d46944bd507d088ecd  dist/HuskyHavoc-Source.zip

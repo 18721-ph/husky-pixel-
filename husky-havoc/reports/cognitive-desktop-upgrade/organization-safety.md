@@ -1,0 +1,9 @@
+# Desktop organization safety
+
+Actual desktop coordinate changes are authorized by the user. This implementation uses supported IFolderView and SelectAndPositionItems with stable PIDLs. It does not inject Explorer, manipulate remote memory or move/delete/rename files. A real-desktop probe enumerated 38 items and their icon bitmaps, observed 75×105 grid spacing and auto-arrange off, wrote one item's unchanged original coordinate, then verified that every position was unchanged. This is API capability evidence, not a real rearrangement test.
+
+Real manual and scheduled rearrangement is explicitly gated off: the eight virtual transport prototypes do not yet guarantee supported surfaces, convincing contact and interruption-safe resumption. Preview remains available with grouped, uniform, edge and deterministic daily random layout choices. Multi-monitor/nonzero-origin layouts are also rejected pending native/logical coordinate calibration. Auto-arrange is never disabled by the app. Protected system icons and persisted exclusions are respected; cyclic occupied destinations are rejected rather than staged speculatively.
+
+Original Shell icons remain visible while a temporary representation would travel. Avoiding that duplication without changing desktop settings is unresolved. Extension-based folder classification, native grid-origin calibration and all eight choreography methods require additional physical validation. No prototype is advertised as production-ready transport.
+
+[IFolderView](https://learn.microsoft.com/en-us/windows/win32/api/shobjidl_core/nn-shobjidl_core-ifolderview), [SelectAndPositionItems](https://learn.microsoft.com/en-us/windows/win32/api/shobjidl_core/nf-shobjidl_core-ifolderview-selectandpositionitems), [Microsoft supported positioning example](https://devblogs.microsoft.com/oldnewthing/20211122-00/?p=105948).

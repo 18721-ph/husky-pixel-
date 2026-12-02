@@ -1,0 +1,2452 @@
+{
+  "checks": {
+    "interactive_opaque_pixel_hits_overlay": true,
+    "interactive_transparent_pixel_passes": true,
+    "ghost_opaque_pixel_passes": true,
+    "noactivate_toolwindow_layered": true,
+    "mouseactivate_returns_noactivate": true,
+    "native_owner_absent_or_same_process": true,
+    "show_preserves_foreground": true,
+    "maximized_window_not_fullscreen": true,
+    "fullscreen_window_recognized": true,
+    "minimized_window_not_fullscreen": true,
+    "auxiliary_close_retains_runtime": true,
+    "remained_visible_and_running": true,
+    "tray_exit_stopped_timers": true,
+    "event_loop_exit_code": 0
+  },
+  "samples": [
+    {
+      "seconds": 1.0,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 73.57,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 2.0,
+      "mode": "interactive_idle",
+      "cpu_one_core": 1.6,
+      "rss_mib": 73.57,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 2.99,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 73.57,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 3.99,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 73.57,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 4.99,
+      "mode": "interactive_idle",
+      "cpu_one_core": 1.6,
+      "rss_mib": 73.61,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 5.99,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 73.61,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 6.99,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 73.61,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 7.99,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 73.61,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 8.99,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 73.61,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 10.0,
+      "mode": "interactive_idle",
+      "cpu_one_core": 1.5,
+      "rss_mib": 73.61,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 10.99,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 73.62,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 12.01,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 73.62,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 13.01,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 73.62,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 14.01,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 73.62,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 15.02,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 73.62,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 16.0,
+      "mode": "interactive_idle",
+      "cpu_one_core": 3.2,
+      "rss_mib": 73.63,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 17.02,
+      "mode": "interactive_idle",
+      "cpu_one_core": 1.5,
+      "rss_mib": 73.63,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 18.01,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 73.63,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 19.02,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 73.63,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 20.01,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 73.63,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 21.01,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 73.64,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 22.01,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 73.64,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 23.01,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 73.64,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 24.02,
+      "mode": "interactive_idle",
+      "cpu_one_core": 1.5,
+      "rss_mib": 73.64,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 25.03,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 73.64,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 26.02,
+      "mode": "interactive_idle",
+      "cpu_one_core": 1.6,
+      "rss_mib": 73.64,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 27.02,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 73.64,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 28.03,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 73.64,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 29.02,
+      "mode": "interactive_idle",
+      "cpu_one_core": 1.6,
+      "rss_mib": 73.65,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 30.02,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 73.65,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 31.02,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 73.68,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 32.03,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 73.68,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 33.02,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 73.68,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 34.02,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.09,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 35.02,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.09,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 36.02,
+      "mode": "interactive_idle",
+      "cpu_one_core": 1.6,
+      "rss_mib": 70.1,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 37.03,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.1,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 38.02,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.1,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 39.03,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.1,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 40.02,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.1,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 41.03,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.11,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 42.02,
+      "mode": "interactive_idle",
+      "cpu_one_core": 1.6,
+      "rss_mib": 70.11,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 43.04,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.11,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 44.05,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.11,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 45.07,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.11,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 46.07,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.12,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 47.08,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.12,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 48.08,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.12,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 49.07,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.12,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 50.07,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.12,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 51.08,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.13,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 52.08,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.14,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 53.08,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.14,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 54.08,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.14,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 55.07,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.14,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 56.08,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.15,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 57.1,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.15,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 58.1,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.1,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 59.09,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.1,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 60.1,
+      "mode": "interactive_idle",
+      "cpu_one_core": 1.6,
+      "rss_mib": 70.1,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 61.1,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.11,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 62.08,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.11,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 63.09,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.11,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 64.11,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.11,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 65.11,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.11,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 66.12,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.12,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 67.12,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.12,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 68.12,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.12,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 69.11,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.12,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 70.11,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.12,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 71.13,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.12,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 72.13,
+      "mode": "interactive_idle",
+      "cpu_one_core": 1.6,
+      "rss_mib": 70.12,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 73.13,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.12,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 74.13,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.12,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 75.13,
+      "mode": "interactive_idle",
+      "cpu_one_core": 1.6,
+      "rss_mib": 70.13,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 76.13,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.15,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 77.14,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.15,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 78.15,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.15,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 79.17,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 68.98,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 80.16,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 68.98,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 81.17,
+      "mode": "interactive_idle",
+      "cpu_one_core": 1.5,
+      "rss_mib": 69.16,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 82.17,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.16,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 83.17,
+      "mode": "interactive_idle",
+      "cpu_one_core": 1.6,
+      "rss_mib": 69.16,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 84.17,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.16,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 85.16,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.16,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 86.17,
+      "mode": "interactive_idle",
+      "cpu_one_core": 3.1,
+      "rss_mib": 69.16,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 87.18,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.16,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 88.19,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.16,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 89.19,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.16,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 90.2,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.16,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 91.22,
+      "mode": "interactive_idle",
+      "cpu_one_core": 3.0,
+      "rss_mib": 69.18,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 92.22,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.18,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 93.24,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.18,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 94.24,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.18,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 95.24,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.18,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 96.25,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.18,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 97.25,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.18,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 98.24,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.18,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 99.26,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.18,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 100.27,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.18,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 101.26,
+      "mode": "interactive_idle",
+      "cpu_one_core": 4.7,
+      "rss_mib": 69.2,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 102.26,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.2,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 103.26,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.2,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 104.26,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.2,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 105.26,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.2,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 106.26,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.2,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 107.26,
+      "mode": "interactive_idle",
+      "cpu_one_core": 1.6,
+      "rss_mib": 69.2,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 108.25,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.2,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 109.26,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.2,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 110.26,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.2,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 111.26,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.2,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 112.25,
+      "mode": "interactive_idle",
+      "cpu_one_core": 1.6,
+      "rss_mib": 69.2,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 113.25,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.2,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 114.26,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.2,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 115.26,
+      "mode": "interactive_idle",
+      "cpu_one_core": 1.6,
+      "rss_mib": 69.2,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 116.26,
+      "mode": "interactive_idle",
+      "cpu_one_core": 1.6,
+      "rss_mib": 69.2,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 117.26,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.2,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 118.26,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.2,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 119.26,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.2,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 120.27,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.2,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 121.27,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.2,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 122.27,
+      "mode": "interactive_idle",
+      "cpu_one_core": 3.1,
+      "rss_mib": 69.18,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 123.27,
+      "mode": "interactive_idle",
+      "cpu_one_core": 3.1,
+      "rss_mib": 69.18,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 124.27,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.16,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 125.29,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.16,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 126.29,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.16,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 127.3,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.16,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 128.29,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.16,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 129.29,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.16,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 130.29,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.16,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 131.29,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.16,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 132.3,
+      "mode": "interactive_idle",
+      "cpu_one_core": 4.7,
+      "rss_mib": 69.17,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 133.29,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.17,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 134.29,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.17,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 135.29,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.17,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 136.3,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.17,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 137.29,
+      "mode": "interactive_idle",
+      "cpu_one_core": 1.6,
+      "rss_mib": 69.18,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 138.29,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.18,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 139.3,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.18,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 140.32,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.18,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 141.33,
+      "mode": "interactive_idle",
+      "cpu_one_core": 1.5,
+      "rss_mib": 69.18,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 142.32,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.18,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 143.33,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.18,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 144.33,
+      "mode": "interactive_idle",
+      "cpu_one_core": 1.6,
+      "rss_mib": 69.18,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 145.33,
+      "mode": "interactive_idle",
+      "cpu_one_core": 7.8,
+      "rss_mib": 69.18,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 146.32,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.18,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 147.33,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.17,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 148.34,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.2,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 149.34,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.2,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 150.34,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.2,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 151.35,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.2,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 152.36,
+      "mode": "interactive_idle",
+      "cpu_one_core": 1.5,
+      "rss_mib": 69.2,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 153.36,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.2,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 154.36,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.2,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 155.37,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.2,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 156.37,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.2,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 157.37,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.21,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 158.37,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.21,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 159.37,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.21,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 160.37,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.21,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 161.38,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.21,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 162.39,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.21,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 163.38,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.21,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 164.38,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.21,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 165.39,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.21,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 166.38,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.21,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 167.39,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.22,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 168.4,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.22,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 169.39,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.22,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 170.41,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.22,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 171.4,
+      "mode": "interactive_idle",
+      "cpu_one_core": 1.6,
+      "rss_mib": 69.22,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 172.39,
+      "mode": "interactive_idle",
+      "cpu_one_core": 3.1,
+      "rss_mib": 69.22,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 173.41,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.22,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 174.42,
+      "mode": "interactive_idle",
+      "cpu_one_core": 1.6,
+      "rss_mib": 69.22,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 175.42,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.22,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 176.42,
+      "mode": "interactive_idle",
+      "cpu_one_core": 1.6,
+      "rss_mib": 69.22,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 177.41,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.24,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 178.41,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.24,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 179.42,
+      "mode": "interactive_idle",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.24,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 180.41,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.24,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 181.41,
+      "mode": "reactions",
+      "cpu_one_core": 14.1,
+      "rss_mib": 70.89,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 182.42,
+      "mode": "reactions",
+      "cpu_one_core": 18.5,
+      "rss_mib": 73.84,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 183.42,
+      "mode": "reactions",
+      "cpu_one_core": 10.9,
+      "rss_mib": 78.27,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 184.42,
+      "mode": "reactions",
+      "cpu_one_core": 6.3,
+      "rss_mib": 80.52,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 185.42,
+      "mode": "reactions",
+      "cpu_one_core": 1.6,
+      "rss_mib": 80.77,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 186.41,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 80.77,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 187.41,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 80.8,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 188.42,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 80.8,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 189.41,
+      "mode": "reactions",
+      "cpu_one_core": 12.6,
+      "rss_mib": 80.8,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 190.41,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 80.8,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 191.41,
+      "mode": "reactions",
+      "cpu_one_core": 4.7,
+      "rss_mib": 80.8,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 192.41,
+      "mode": "reactions",
+      "cpu_one_core": 21.9,
+      "rss_mib": 80.81,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 193.42,
+      "mode": "reactions",
+      "cpu_one_core": 7.7,
+      "rss_mib": 80.81,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 194.42,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 80.81,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 195.41,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 80.81,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 196.42,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 80.81,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 197.42,
+      "mode": "reactions",
+      "cpu_one_core": 9.4,
+      "rss_mib": 81.58,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 198.41,
+      "mode": "reactions",
+      "cpu_one_core": 17.3,
+      "rss_mib": 82.23,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 199.41,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 83.21,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 200.42,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 83.79,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 201.41,
+      "mode": "reactions",
+      "cpu_one_core": 1.6,
+      "rss_mib": 84.29,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 202.42,
+      "mode": "reactions",
+      "cpu_one_core": 6.2,
+      "rss_mib": 84.3,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 203.41,
+      "mode": "reactions",
+      "cpu_one_core": 1.6,
+      "rss_mib": 84.3,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 204.42,
+      "mode": "reactions",
+      "cpu_one_core": 4.7,
+      "rss_mib": 84.3,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 205.41,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 84.3,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 206.41,
+      "mode": "reactions",
+      "cpu_one_core": 15.6,
+      "rss_mib": 84.8,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 207.42,
+      "mode": "reactions",
+      "cpu_one_core": 1.6,
+      "rss_mib": 85.08,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 208.42,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 86.21,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 209.41,
+      "mode": "reactions",
+      "cpu_one_core": 7.9,
+      "rss_mib": 87.35,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 210.42,
+      "mode": "reactions",
+      "cpu_one_core": 1.5,
+      "rss_mib": 87.35,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 211.42,
+      "mode": "reactions",
+      "cpu_one_core": 1.6,
+      "rss_mib": 87.35,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 212.42,
+      "mode": "reactions",
+      "cpu_one_core": 1.6,
+      "rss_mib": 87.37,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 213.42,
+      "mode": "reactions",
+      "cpu_one_core": 1.6,
+      "rss_mib": 87.37,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 214.42,
+      "mode": "reactions",
+      "cpu_one_core": 9.4,
+      "rss_mib": 87.37,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 215.41,
+      "mode": "reactions",
+      "cpu_one_core": 7.8,
+      "rss_mib": 87.37,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 216.42,
+      "mode": "reactions",
+      "cpu_one_core": 3.1,
+      "rss_mib": 87.37,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 217.42,
+      "mode": "reactions",
+      "cpu_one_core": 4.7,
+      "rss_mib": 87.38,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 218.42,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 87.38,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 219.42,
+      "mode": "reactions",
+      "cpu_one_core": 3.1,
+      "rss_mib": 87.38,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 220.43,
+      "mode": "reactions",
+      "cpu_one_core": 3.1,
+      "rss_mib": 87.38,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 221.42,
+      "mode": "reactions",
+      "cpu_one_core": 1.6,
+      "rss_mib": 87.38,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 222.42,
+      "mode": "reactions",
+      "cpu_one_core": 4.7,
+      "rss_mib": 87.39,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 223.42,
+      "mode": "reactions",
+      "cpu_one_core": 1.6,
+      "rss_mib": 87.39,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 224.41,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 87.39,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 225.41,
+      "mode": "reactions",
+      "cpu_one_core": 12.5,
+      "rss_mib": 87.39,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 226.42,
+      "mode": "reactions",
+      "cpu_one_core": 7.7,
+      "rss_mib": 87.39,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 227.42,
+      "mode": "reactions",
+      "cpu_one_core": 3.1,
+      "rss_mib": 87.39,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 228.42,
+      "mode": "reactions",
+      "cpu_one_core": 1.6,
+      "rss_mib": 87.39,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 229.42,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 87.39,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 230.42,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 87.39,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 231.42,
+      "mode": "reactions",
+      "cpu_one_core": 4.6,
+      "rss_mib": 87.39,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 232.42,
+      "mode": "reactions",
+      "cpu_one_core": 17.3,
+      "rss_mib": 87.4,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 233.41,
+      "mode": "reactions",
+      "cpu_one_core": 1.6,
+      "rss_mib": 87.3,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 234.43,
+      "mode": "reactions",
+      "cpu_one_core": 12.3,
+      "rss_mib": 87.3,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 235.42,
+      "mode": "reactions",
+      "cpu_one_core": 4.7,
+      "rss_mib": 87.3,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 236.43,
+      "mode": "reactions",
+      "cpu_one_core": 1.6,
+      "rss_mib": 87.3,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 237.46,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 87.0,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 238.45,
+      "mode": "reactions",
+      "cpu_one_core": 4.7,
+      "rss_mib": 87.0,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 239.44,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 86.96,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 240.45,
+      "mode": "reactions",
+      "cpu_one_core": 9.3,
+      "rss_mib": 86.96,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 241.47,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 86.96,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 242.46,
+      "mode": "reactions",
+      "cpu_one_core": 4.7,
+      "rss_mib": 86.96,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 243.46,
+      "mode": "reactions",
+      "cpu_one_core": 10.9,
+      "rss_mib": 86.96,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 244.46,
+      "mode": "reactions",
+      "cpu_one_core": 1.6,
+      "rss_mib": 86.96,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 245.46,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 86.96,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 246.47,
+      "mode": "reactions",
+      "cpu_one_core": 3.1,
+      "rss_mib": 86.96,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 247.47,
+      "mode": "reactions",
+      "cpu_one_core": 6.3,
+      "rss_mib": 86.96,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 248.46,
+      "mode": "reactions",
+      "cpu_one_core": 7.9,
+      "rss_mib": 86.96,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 249.46,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 86.96,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 250.47,
+      "mode": "reactions",
+      "cpu_one_core": 1.6,
+      "rss_mib": 86.96,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 251.47,
+      "mode": "reactions",
+      "cpu_one_core": 1.6,
+      "rss_mib": 86.96,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 252.47,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 86.96,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 253.47,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 86.96,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 254.46,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 86.96,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 255.46,
+      "mode": "reactions",
+      "cpu_one_core": 1.6,
+      "rss_mib": 86.96,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 256.47,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 86.96,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 257.46,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 86.96,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 258.46,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 86.96,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 259.47,
+      "mode": "reactions",
+      "cpu_one_core": 9.3,
+      "rss_mib": 86.96,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 260.46,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 86.96,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 261.46,
+      "mode": "reactions",
+      "cpu_one_core": 3.1,
+      "rss_mib": 86.96,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 262.47,
+      "mode": "reactions",
+      "cpu_one_core": 1.6,
+      "rss_mib": 78.41,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 263.46,
+      "mode": "reactions",
+      "cpu_one_core": 4.7,
+      "rss_mib": 78.41,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 264.48,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 78.41,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 265.48,
+      "mode": "reactions",
+      "cpu_one_core": 3.1,
+      "rss_mib": 78.41,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 266.48,
+      "mode": "reactions",
+      "cpu_one_core": 6.3,
+      "rss_mib": 78.4,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 267.47,
+      "mode": "reactions",
+      "cpu_one_core": 1.6,
+      "rss_mib": 78.4,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 268.49,
+      "mode": "reactions",
+      "cpu_one_core": 6.2,
+      "rss_mib": 78.42,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 269.49,
+      "mode": "reactions",
+      "cpu_one_core": 3.1,
+      "rss_mib": 78.42,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 270.5,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 73.95,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 271.49,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 73.95,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 272.49,
+      "mode": "reactions",
+      "cpu_one_core": 3.1,
+      "rss_mib": 73.95,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 273.5,
+      "mode": "reactions",
+      "cpu_one_core": 1.5,
+      "rss_mib": 73.98,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 274.5,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 73.98,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 275.49,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 73.98,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 276.5,
+      "mode": "reactions",
+      "cpu_one_core": 3.1,
+      "rss_mib": 73.98,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 277.49,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 73.98,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 278.5,
+      "mode": "reactions",
+      "cpu_one_core": 4.6,
+      "rss_mib": 73.98,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 279.53,
+      "mode": "reactions",
+      "cpu_one_core": 3.0,
+      "rss_mib": 73.98,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 280.54,
+      "mode": "reactions",
+      "cpu_one_core": 4.7,
+      "rss_mib": 70.77,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 281.55,
+      "mode": "reactions",
+      "cpu_one_core": 10.8,
+      "rss_mib": 70.77,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 282.55,
+      "mode": "reactions",
+      "cpu_one_core": 1.6,
+      "rss_mib": 70.77,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 283.57,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.8,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 284.56,
+      "mode": "reactions",
+      "cpu_one_core": 6.3,
+      "rss_mib": 70.8,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 285.57,
+      "mode": "reactions",
+      "cpu_one_core": 1.5,
+      "rss_mib": 70.8,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 286.59,
+      "mode": "reactions",
+      "cpu_one_core": 3.1,
+      "rss_mib": 70.8,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 287.59,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 70.8,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 288.59,
+      "mode": "reactions",
+      "cpu_one_core": 1.6,
+      "rss_mib": 70.8,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 289.59,
+      "mode": "reactions",
+      "cpu_one_core": 4.7,
+      "rss_mib": 70.8,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 290.59,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.65,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 291.59,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.65,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 292.59,
+      "mode": "reactions",
+      "cpu_one_core": 4.7,
+      "rss_mib": 69.65,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 293.61,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.68,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 294.62,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.68,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 295.63,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.68,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 296.65,
+      "mode": "reactions",
+      "cpu_one_core": 4.6,
+      "rss_mib": 69.68,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 297.65,
+      "mode": "reactions",
+      "cpu_one_core": 3.1,
+      "rss_mib": 69.68,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 298.65,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.69,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 299.65,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 69.69,
+      "visible": true,
+      "timer_active": true
+    },
+    {
+      "seconds": 300.65,
+      "mode": "reactions",
+      "cpu_one_core": 0.0,
+      "rss_mib": 68.14,
+      "visible": true,
+      "timer_active": true
+    }
+  ],
+  "duration_target": 300,
+  "physical_testing": "Automated native-window checks in the tool desktop; no physical user gestures, Explorer/VS Code close, or lock/unlock test.",
+  "desktop_observation": {
+    "taskbars": 0,
+    "desktop_visible": false,
+    "visible_application_windows": 0,
+    "network_state": "unknown",
+    "power": "PowerStatus(present=True, percent=64, plugged=True)"
+  },
+  "monitor_count": 1,
+  "foreground_available": false,
+  "interactive_idle": {
+    "mean_cpu_one_core": 0.42,
+    "peak_rss_mib": 73.68,
+    "rss_first_last_mib": [
+      73.57,
+      69.24
+    ]
+  },
+  "reactions": {
+    "mean_cpu_one_core": 3.5,
+    "peak_rss_mib": 87.4,
+    "rss_first_last_mib": [
+      73.84,
+      68.14
+    ]
+  },
+  "elapsed": 300.65,
+  "asset_verification": {
+    "files": 126,
+    "changed": []
+  }
+}

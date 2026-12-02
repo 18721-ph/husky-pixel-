@@ -1,0 +1,3 @@
+# Protected-region validation
+
+See [experiment results](locomotion.md), protected-region-results.json, experiments/navigation.csv and test-results.json. Automated cases cover whole-body inflation, blocked destinations, a second obstructing control, conservative no-safe-point suppression, sleeping single-click relocation, and command recovery. Zero sampled overlap is specific to the synthetic test set. Real ChatGPT and Spotify obstruction duration is unmeasured. Click commitment retains the operating-system multi-click interval to prevent a second click reaching an underlying control after premature relocation.

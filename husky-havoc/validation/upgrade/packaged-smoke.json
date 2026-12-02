@@ -1,0 +1,9 @@
+{
+  "alive_after_two_seconds": true,
+  "exit_code": 0,
+  "elapsed_seconds": 8.74,
+  "native_overlay_present": true,
+  "second_instance_exit_code": 0,
+  "second_instance_elapsed_seconds": 0.61,
+  "executable_sha256": "aa1817d1d483b485c3a81f4f6b44421af511bc6d036de82e7b9d003b09558786"
+}

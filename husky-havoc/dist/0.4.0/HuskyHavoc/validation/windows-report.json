@@ -1,0 +1,410 @@
+{
+  "platform": "win32",
+  "python": "3.14.7 (main, Aug 14 2026, 15:39:58) [MSC v.1944 64 bit (AMD64)]",
+  "checks": {
+    "layered": true,
+    "clickthrough_style": true,
+    "noactivate": true,
+    "toolwindow_no_taskbar": true,
+    "show_preserves_foreground": true,
+    "interaction_removes_clickthrough": true,
+    "interaction_restores_clickthrough": true,
+    "native_hit_test_passes_through": true,
+    "pause_freezes_simulation": true,
+    "hide": true,
+    "show": true,
+    "fullscreen_geometry_native_window": true,
+    "quiet_mode_hides_when_detector_true": true,
+    "fullscreen_detection": "not verified: OS did not foreground test window"
+  },
+  "samples": [
+    {
+      "seconds": 1.0,
+      "mode": "idle",
+      "cpu_percent_one_core": 0.0,
+      "rss_mb": 78.66
+    },
+    {
+      "seconds": 2.01,
+      "mode": "idle",
+      "cpu_percent_one_core": 0.0,
+      "rss_mb": 78.67
+    },
+    {
+      "seconds": 3.02,
+      "mode": "idle",
+      "cpu_percent_one_core": 1.6,
+      "rss_mb": 78.67
+    },
+    {
+      "seconds": 4.01,
+      "mode": "idle",
+      "cpu_percent_one_core": 0.0,
+      "rss_mb": 78.67
+    },
+    {
+      "seconds": 5.03,
+      "mode": "idle",
+      "cpu_percent_one_core": 3.1,
+      "rss_mb": 78.67
+    },
+    {
+      "seconds": 6.03,
+      "mode": "idle",
+      "cpu_percent_one_core": 0.0,
+      "rss_mb": 78.67
+    },
+    {
+      "seconds": 7.04,
+      "mode": "idle",
+      "cpu_percent_one_core": 1.6,
+      "rss_mb": 78.67
+    },
+    {
+      "seconds": 8.05,
+      "mode": "idle",
+      "cpu_percent_one_core": 0.0,
+      "rss_mb": 78.67
+    },
+    {
+      "seconds": 9.06,
+      "mode": "idle",
+      "cpu_percent_one_core": 3.1,
+      "rss_mb": 78.67
+    },
+    {
+      "seconds": 10.04,
+      "mode": "idle",
+      "cpu_percent_one_core": 1.6,
+      "rss_mb": 78.67
+    },
+    {
+      "seconds": 11.06,
+      "mode": "idle",
+      "cpu_percent_one_core": 0.0,
+      "rss_mb": 78.67
+    },
+    {
+      "seconds": 12.08,
+      "mode": "idle",
+      "cpu_percent_one_core": 0.0,
+      "rss_mb": 78.67
+    },
+    {
+      "seconds": 13.08,
+      "mode": "idle",
+      "cpu_percent_one_core": 0.0,
+      "rss_mb": 78.67
+    },
+    {
+      "seconds": 14.08,
+      "mode": "idle",
+      "cpu_percent_one_core": 3.1,
+      "rss_mb": 78.67
+    },
+    {
+      "seconds": 15.09,
+      "mode": "idle",
+      "cpu_percent_one_core": 0.0,
+      "rss_mb": 78.67
+    },
+    {
+      "seconds": 16.09,
+      "mode": "idle",
+      "cpu_percent_one_core": 0.0,
+      "rss_mb": 78.67
+    },
+    {
+      "seconds": 17.11,
+      "mode": "idle",
+      "cpu_percent_one_core": 0.0,
+      "rss_mb": 78.67
+    },
+    {
+      "seconds": 18.13,
+      "mode": "idle",
+      "cpu_percent_one_core": 3.1,
+      "rss_mb": 78.67
+    },
+    {
+      "seconds": 19.14,
+      "mode": "idle",
+      "cpu_percent_one_core": 0.0,
+      "rss_mb": 78.67
+    },
+    {
+      "seconds": 20.14,
+      "mode": "idle",
+      "cpu_percent_one_core": 0.0,
+      "rss_mb": 78.67
+    },
+    {
+      "seconds": 21.15,
+      "mode": "idle",
+      "cpu_percent_one_core": 1.6,
+      "rss_mb": 78.67
+    },
+    {
+      "seconds": 22.14,
+      "mode": "idle",
+      "cpu_percent_one_core": 0.0,
+      "rss_mb": 78.67
+    },
+    {
+      "seconds": 23.15,
+      "mode": "idle",
+      "cpu_percent_one_core": 1.5,
+      "rss_mb": 78.67
+    },
+    {
+      "seconds": 24.14,
+      "mode": "idle",
+      "cpu_percent_one_core": 0.0,
+      "rss_mb": 78.67
+    },
+    {
+      "seconds": 25.14,
+      "mode": "idle",
+      "cpu_percent_one_core": 0.0,
+      "rss_mb": 78.67
+    },
+    {
+      "seconds": 26.14,
+      "mode": "idle",
+      "cpu_percent_one_core": 1.6,
+      "rss_mb": 78.67
+    },
+    {
+      "seconds": 27.16,
+      "mode": "idle",
+      "cpu_percent_one_core": 0.0,
+      "rss_mb": 78.68
+    },
+    {
+      "seconds": 28.18,
+      "mode": "idle",
+      "cpu_percent_one_core": 1.5,
+      "rss_mb": 78.68
+    },
+    {
+      "seconds": 29.17,
+      "mode": "idle",
+      "cpu_percent_one_core": 1.6,
+      "rss_mb": 78.68
+    },
+    {
+      "seconds": 30.18,
+      "mode": "sprint",
+      "cpu_percent_one_core": 0.0,
+      "rss_mb": 78.68
+    },
+    {
+      "seconds": 31.17,
+      "mode": "sprint",
+      "cpu_percent_one_core": 12.6,
+      "rss_mb": 80.69
+    },
+    {
+      "seconds": 32.17,
+      "mode": "sprint",
+      "cpu_percent_one_core": 10.9,
+      "rss_mb": 81.5
+    },
+    {
+      "seconds": 33.18,
+      "mode": "sprint",
+      "cpu_percent_one_core": 9.3,
+      "rss_mb": 81.84
+    },
+    {
+      "seconds": 34.17,
+      "mode": "sprint",
+      "cpu_percent_one_core": 7.8,
+      "rss_mb": 81.84
+    },
+    {
+      "seconds": 35.17,
+      "mode": "sprint",
+      "cpu_percent_one_core": 6.3,
+      "rss_mb": 81.84
+    },
+    {
+      "seconds": 36.17,
+      "mode": "sprint",
+      "cpu_percent_one_core": 7.8,
+      "rss_mb": 81.84
+    },
+    {
+      "seconds": 37.19,
+      "mode": "sprint",
+      "cpu_percent_one_core": 6.1,
+      "rss_mb": 81.84
+    },
+    {
+      "seconds": 38.19,
+      "mode": "sprint",
+      "cpu_percent_one_core": 7.8,
+      "rss_mb": 81.91
+    },
+    {
+      "seconds": 39.18,
+      "mode": "sprint",
+      "cpu_percent_one_core": 9.5,
+      "rss_mb": 81.91
+    },
+    {
+      "seconds": 40.19,
+      "mode": "sprint",
+      "cpu_percent_one_core": 6.2,
+      "rss_mb": 81.91
+    },
+    {
+      "seconds": 41.19,
+      "mode": "sprint",
+      "cpu_percent_one_core": 4.7,
+      "rss_mb": 81.91
+    },
+    {
+      "seconds": 42.19,
+      "mode": "sprint",
+      "cpu_percent_one_core": 7.8,
+      "rss_mb": 81.91
+    },
+    {
+      "seconds": 43.2,
+      "mode": "sprint",
+      "cpu_percent_one_core": 4.6,
+      "rss_mb": 81.91
+    },
+    {
+      "seconds": 44.18,
+      "mode": "sprint",
+      "cpu_percent_one_core": 4.7,
+      "rss_mb": 81.91
+    },
+    {
+      "seconds": 45.2,
+      "mode": "sprint",
+      "cpu_percent_one_core": 6.2,
+      "rss_mb": 81.91
+    },
+    {
+      "seconds": 46.19,
+      "mode": "sprint",
+      "cpu_percent_one_core": 6.3,
+      "rss_mb": 81.91
+    },
+    {
+      "seconds": 47.19,
+      "mode": "sprint",
+      "cpu_percent_one_core": 6.3,
+      "rss_mb": 81.91
+    },
+    {
+      "seconds": 48.18,
+      "mode": "sprint",
+      "cpu_percent_one_core": 6.3,
+      "rss_mb": 81.91
+    },
+    {
+      "seconds": 49.19,
+      "mode": "sprint",
+      "cpu_percent_one_core": 4.7,
+      "rss_mb": 81.91
+    },
+    {
+      "seconds": 50.19,
+      "mode": "sprint",
+      "cpu_percent_one_core": 6.2,
+      "rss_mb": 81.91
+    },
+    {
+      "seconds": 51.19,
+      "mode": "sprint",
+      "cpu_percent_one_core": 7.9,
+      "rss_mb": 81.91
+    },
+    {
+      "seconds": 52.2,
+      "mode": "sprint",
+      "cpu_percent_one_core": 9.3,
+      "rss_mb": 81.91
+    },
+    {
+      "seconds": 53.2,
+      "mode": "sprint",
+      "cpu_percent_one_core": 6.2,
+      "rss_mb": 81.91
+    },
+    {
+      "seconds": 54.21,
+      "mode": "sprint",
+      "cpu_percent_one_core": 9.3,
+      "rss_mb": 81.91
+    },
+    {
+      "seconds": 55.2,
+      "mode": "sprint",
+      "cpu_percent_one_core": 4.7,
+      "rss_mb": 81.91
+    },
+    {
+      "seconds": 56.22,
+      "mode": "sprint",
+      "cpu_percent_one_core": 9.2,
+      "rss_mb": 81.86
+    },
+    {
+      "seconds": 57.24,
+      "mode": "sprint",
+      "cpu_percent_one_core": 9.2,
+      "rss_mb": 81.86
+    },
+    {
+      "seconds": 58.23,
+      "mode": "sprint",
+      "cpu_percent_one_core": 14.1,
+      "rss_mb": 81.86
+    },
+    {
+      "seconds": 59.24,
+      "mode": "sprint",
+      "cpu_percent_one_core": 9.3,
+      "rss_mb": 81.86
+    },
+    {
+      "seconds": 60.23,
+      "mode": "sprint",
+      "cpu_percent_one_core": 14.1,
+      "rss_mb": 81.86
+    }
+  ],
+  "monitors": [
+    {
+      "name": "\\\\.\\DISPLAY1",
+      "dpi_scale": 1.0,
+      "geometry": [
+        0,
+        0,
+        1366,
+        768
+      ],
+      "work_area": [
+        0,
+        0,
+        1366,
+        768
+      ]
+    }
+  ],
+  "idle": {
+    "mean_cpu_percent_one_core": 0.93,
+    "peak_rss_mb": 78.68
+  },
+  "sprint": {
+    "mean_cpu_percent_one_core": 7.68,
+    "peak_rss_mb": 81.91
+  },
+  "duration_seconds": 60.23,
+  "scope": "Short local measurement, not an extended soak or physical mixed-DPI certification."
+}

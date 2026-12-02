@@ -1,0 +1,6 @@
+{
+  "normal_launch_without_smoke_timer": true,
+  "parent_exited": true,
+  "alive_for_twelve_seconds_after_parent_exit": true,
+  "cleanup": "Only this tool's isolated diagnostic child was terminated after observation."
+}

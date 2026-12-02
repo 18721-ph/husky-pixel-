@@ -1,0 +1,833 @@
+{
+  "actual_read_only_observations": {
+    "foreground_available": false,
+    "taskbar_count": 0,
+    "shell_window_count": 0,
+    "application_window_count": 0,
+    "desktop_visible": false,
+    "network": "internet",
+    "power": {
+      "present": true,
+      "percent": 58,
+      "plugged": true
+    },
+    "monitors": 1,
+    "dpi_ratios": [
+      1.0
+    ]
+  },
+  "physical_tests": {
+    "Explorer_close": "not performed",
+    "taskbar_auto_hide": "not accessible in tool desktop",
+    "network_disconnect_or_VPN_change": "not performed",
+    "battery_change": "not performed",
+    "lock_unlock": "not performed",
+    "Explorer_restart": "not performed"
+  },
+  "shell_uia": {
+    "status": "available",
+    "shortcut_count": 0,
+    "recycle_bin_found": false,
+    "notification_targets": []
+  },
+  "synthetic_native_platform": {
+    "description": "Our own frameless native test window, not Explorer taskbar or physical user testing.",
+    "samples": 99,
+    "all_aligned": true,
+    "animations_preserved": true,
+    "rows": [
+      {
+        "action": "walk",
+        "offset": 0,
+        "paw_y": 768,
+        "expected_y": 768,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "walk",
+        "offset": 8,
+        "paw_y": 760.0,
+        "expected_y": 760,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "walk",
+        "offset": 16,
+        "paw_y": 752.0,
+        "expected_y": 752,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "walk",
+        "offset": 32,
+        "paw_y": 736.0,
+        "expected_y": 736,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "walk",
+        "offset": 48,
+        "paw_y": 720.0,
+        "expected_y": 720,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "walk",
+        "offset": 64,
+        "paw_y": 704.0,
+        "expected_y": 704,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "walk",
+        "offset": 48,
+        "paw_y": 720.0,
+        "expected_y": 720,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "walk",
+        "offset": 32,
+        "paw_y": 736.0,
+        "expected_y": 736,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "walk",
+        "offset": 16,
+        "paw_y": 752.0,
+        "expected_y": 752,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "walk",
+        "offset": 8,
+        "paw_y": 760.0,
+        "expected_y": 760,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "walk",
+        "offset": 0,
+        "paw_y": 768,
+        "expected_y": 768,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "walk",
+        "offset": 0,
+        "paw_y": 768,
+        "expected_y": 768,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "walk",
+        "offset": 8,
+        "paw_y": 760.0,
+        "expected_y": 760,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "walk",
+        "offset": 16,
+        "paw_y": 752.0,
+        "expected_y": 752,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "walk",
+        "offset": 32,
+        "paw_y": 736.0,
+        "expected_y": 736,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "walk",
+        "offset": 48,
+        "paw_y": 720.0,
+        "expected_y": 720,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "walk",
+        "offset": 64,
+        "paw_y": 704.0,
+        "expected_y": 704,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "walk",
+        "offset": 48,
+        "paw_y": 720.0,
+        "expected_y": 720,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "walk",
+        "offset": 32,
+        "paw_y": 736.0,
+        "expected_y": 736,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "walk",
+        "offset": 16,
+        "paw_y": 752.0,
+        "expected_y": 752,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "walk",
+        "offset": 8,
+        "paw_y": 760.0,
+        "expected_y": 760,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "walk",
+        "offset": 0,
+        "paw_y": 768,
+        "expected_y": 768,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "walk",
+        "offset": 0,
+        "paw_y": 768,
+        "expected_y": 768,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "walk",
+        "offset": 8,
+        "paw_y": 760.0,
+        "expected_y": 760,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "walk",
+        "offset": 16,
+        "paw_y": 752.0,
+        "expected_y": 752,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "walk",
+        "offset": 32,
+        "paw_y": 736.0,
+        "expected_y": 736,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "walk",
+        "offset": 48,
+        "paw_y": 720.0,
+        "expected_y": 720,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "walk",
+        "offset": 64,
+        "paw_y": 704.0,
+        "expected_y": 704,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "walk",
+        "offset": 48,
+        "paw_y": 720.0,
+        "expected_y": 720,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "walk",
+        "offset": 32,
+        "paw_y": 736.0,
+        "expected_y": 736,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "walk",
+        "offset": 16,
+        "paw_y": 752.0,
+        "expected_y": 752,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "walk",
+        "offset": 8,
+        "paw_y": 760.0,
+        "expected_y": 760,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "walk",
+        "offset": 0,
+        "paw_y": 768,
+        "expected_y": 768,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 0,
+        "paw_y": 768,
+        "expected_y": 768,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 8,
+        "paw_y": 760.0,
+        "expected_y": 760,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 16,
+        "paw_y": 752.0,
+        "expected_y": 752,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 32,
+        "paw_y": 736.0,
+        "expected_y": 736,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 48,
+        "paw_y": 720.0,
+        "expected_y": 720,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 64,
+        "paw_y": 704.0,
+        "expected_y": 704,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 48,
+        "paw_y": 720.0,
+        "expected_y": 720,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 32,
+        "paw_y": 736.0,
+        "expected_y": 736,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 16,
+        "paw_y": 752.0,
+        "expected_y": 752,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 8,
+        "paw_y": 760.0,
+        "expected_y": 760,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 0,
+        "paw_y": 768,
+        "expected_y": 768,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 0,
+        "paw_y": 768,
+        "expected_y": 768,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 8,
+        "paw_y": 760.0,
+        "expected_y": 760,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 16,
+        "paw_y": 752.0,
+        "expected_y": 752,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 32,
+        "paw_y": 736.0,
+        "expected_y": 736,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 48,
+        "paw_y": 720.0,
+        "expected_y": 720,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 64,
+        "paw_y": 704.0,
+        "expected_y": 704,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 48,
+        "paw_y": 720.0,
+        "expected_y": 720,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 32,
+        "paw_y": 736.0,
+        "expected_y": 736,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 16,
+        "paw_y": 752.0,
+        "expected_y": 752,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 8,
+        "paw_y": 760.0,
+        "expected_y": 760,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 0,
+        "paw_y": 768,
+        "expected_y": 768,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 0,
+        "paw_y": 768,
+        "expected_y": 768,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 8,
+        "paw_y": 760.0,
+        "expected_y": 760,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 16,
+        "paw_y": 752.0,
+        "expected_y": 752,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 32,
+        "paw_y": 736.0,
+        "expected_y": 736,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 48,
+        "paw_y": 720.0,
+        "expected_y": 720,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 64,
+        "paw_y": 704.0,
+        "expected_y": 704,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 48,
+        "paw_y": 720.0,
+        "expected_y": 720,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 32,
+        "paw_y": 736.0,
+        "expected_y": 736,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 16,
+        "paw_y": 752.0,
+        "expected_y": 752,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 8,
+        "paw_y": 760.0,
+        "expected_y": 760,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sleep",
+        "offset": 0,
+        "paw_y": 768,
+        "expected_y": 768,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 0,
+        "paw_y": 768,
+        "expected_y": 768,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 8,
+        "paw_y": 760.0,
+        "expected_y": 760,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 16,
+        "paw_y": 752.0,
+        "expected_y": 752,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 32,
+        "paw_y": 736.0,
+        "expected_y": 736,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 48,
+        "paw_y": 720.0,
+        "expected_y": 720,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 64,
+        "paw_y": 704.0,
+        "expected_y": 704,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 48,
+        "paw_y": 720.0,
+        "expected_y": 720,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 32,
+        "paw_y": 736.0,
+        "expected_y": 736,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 16,
+        "paw_y": 752.0,
+        "expected_y": 752,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 8,
+        "paw_y": 760.0,
+        "expected_y": 760,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 0,
+        "paw_y": 768,
+        "expected_y": 768,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 0,
+        "paw_y": 768,
+        "expected_y": 768,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 8,
+        "paw_y": 760.0,
+        "expected_y": 760,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 16,
+        "paw_y": 752.0,
+        "expected_y": 752,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 32,
+        "paw_y": 736.0,
+        "expected_y": 736,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 48,
+        "paw_y": 720.0,
+        "expected_y": 720,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 64,
+        "paw_y": 704.0,
+        "expected_y": 704,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 48,
+        "paw_y": 720.0,
+        "expected_y": 720,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 32,
+        "paw_y": 736.0,
+        "expected_y": 736,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 16,
+        "paw_y": 752.0,
+        "expected_y": 752,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 8,
+        "paw_y": 760.0,
+        "expected_y": 760,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 0,
+        "paw_y": 768,
+        "expected_y": 768,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 0,
+        "paw_y": 768,
+        "expected_y": 768,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 8,
+        "paw_y": 760.0,
+        "expected_y": 760,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 16,
+        "paw_y": 752.0,
+        "expected_y": 752,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 32,
+        "paw_y": 736.0,
+        "expected_y": 736,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 48,
+        "paw_y": 720.0,
+        "expected_y": 720,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 64,
+        "paw_y": 704.0,
+        "expected_y": 704,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 48,
+        "paw_y": 720.0,
+        "expected_y": 720,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 32,
+        "paw_y": 736.0,
+        "expected_y": 736,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 16,
+        "paw_y": 752.0,
+        "expected_y": 752,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 8,
+        "paw_y": 760.0,
+        "expected_y": 760,
+        "aligned": true,
+        "animation_unchanged": true
+      },
+      {
+        "action": "sit",
+        "offset": 0,
+        "paw_y": 768,
+        "expected_y": 768,
+        "aligned": true,
+        "animation_unchanged": true
+      }
+    ]
+  }
+}

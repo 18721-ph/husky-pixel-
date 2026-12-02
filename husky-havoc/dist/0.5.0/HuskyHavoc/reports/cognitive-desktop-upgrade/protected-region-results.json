@@ -1,0 +1,45 @@
+{
+  "linear-control": {
+    "runs": 120,
+    "visible_routes": 120,
+    "overlap_seconds": {
+      "median": 3.1166666666666667,
+      "p95": 3.45,
+      "max": 3.45
+    },
+    "duration_seconds": {
+      "median": 3.6416666666666666,
+      "p95": 3.975,
+      "max": 3.975
+    }
+  },
+  "visibility-graph": {
+    "runs": 120,
+    "visible_routes": 120,
+    "overlap_seconds": {
+      "median": 0.0,
+      "p95": 0.0,
+      "max": 0.0
+    },
+    "duration_seconds": {
+      "median": 5.377470870757191,
+      "p95": 6.656817799571249,
+      "max": 6.656817799571249
+    }
+  },
+  "ballistic-surface": {
+    "runs": 120,
+    "visible_routes": 120,
+    "overlap_seconds": {
+      "median": 0.0,
+      "p95": 0.0,
+      "max": 0.0
+    },
+    "duration_seconds": {
+      "median": 4.226315789473684,
+      "p95": 4.713157894736842,
+      "max": 4.713157894736842
+    }
+  },
+  "limitations": "fps labels are coverage labels; trajectory collision validation samples at 120 Hz. Visibility-graph paths are geometric, not physically executable walks through air. Ballistic infeasibility suppresses the overlay, not an invented successful jump."
+}

@@ -1,0 +1,288 @@
+[
+  {
+    "application": "chrome.exe",
+    "category": "browser",
+    "metadata": {
+      "regions": [
+        {
+          "rect": [
+            1229,
+            0,
+            1274,
+            40
+          ],
+          "focused": false,
+          "role": "Button"
+        },
+        {
+          "rect": [
+            1274,
+            0,
+            1320,
+            40
+          ],
+          "focused": false,
+          "role": "Button"
+        },
+        {
+          "rect": [
+            1320,
+            0,
+            1366,
+            40
+          ],
+          "focused": false,
+          "role": "Button"
+        },
+        {
+          "rect": [
+            1015,
+            0,
+            1043,
+            41
+          ],
+          "focused": false,
+          "role": "Button"
+        },
+        {
+          "rect": [
+            0,
+            46,
+            40,
+            80
+          ],
+          "focused": false,
+          "role": "Button"
+        },
+        {
+          "rect": [
+            42,
+            46,
+            76,
+            80
+          ],
+          "focused": false,
+          "role": "Button"
+        },
+        {
+          "rect": [
+            78,
+            46,
+            112,
+            80
+          ],
+          "focused": false,
+          "role": "Button"
+        },
+        {
+          "rect": [
+            1290,
+            46,
+            1324,
+            80
+          ],
+          "focused": false,
+          "role": "Button"
+        },
+        {
+          "rect": [
+            1326,
+            46,
+            1366,
+            80
+          ],
+          "focused": false,
+          "role": "Button"
+        },
+        {
+          "rect": [
+            6,
+            6,
+            34,
+            34
+          ],
+          "focused": false,
+          "role": "Button"
+        },
+        {
+          "rect": [
+            1097,
+            0,
+            1217,
+            40
+          ],
+          "focused": false,
+          "role": "Button"
+        }
+      ],
+      "visited": 35,
+      "status": "available"
+    },
+    "seconds": 1.4616296999738552,
+    "maximized": true,
+    "scope": "No Name, Value, Text, URL or content queries. No window switching or tab creation."
+  },
+  {
+    "application": "brave.exe",
+    "category": "browser",
+    "metadata": {
+      "regions": [
+        {
+          "rect": [
+            -32129,
+            -31999,
+            -32084,
+            -31960
+          ],
+          "focused": false,
+          "role": "Button"
+        },
+        {
+          "rect": [
+            -32084,
+            -31999,
+            -32038,
+            -31960
+          ],
+          "focused": false,
+          "role": "Button"
+        },
+        {
+          "rect": [
+            -32038,
+            -31999,
+            -31992,
+            -31960
+          ],
+          "focused": false,
+          "role": "Button"
+        },
+        {
+          "rect": [
+            -30999,
+            -32000,
+            -30971,
+            -31960
+          ],
+          "focused": false,
+          "role": "Button"
+        },
+        {
+          "rect": [
+            -31986,
+            -31954,
+            -31958,
+            -31926
+          ],
+          "focused": false,
+          "role": "Button"
+        },
+        {
+          "rect": [
+            -31956,
+            -31954,
+            -31928,
+            -31926
+          ],
+          "focused": false,
+          "role": "Button"
+        },
+        {
+          "rect": [
+            -31926,
+            -31954,
+            -31898,
+            -31926
+          ],
+          "focused": false,
+          "role": "Button"
+        },
+        {
+          "rect": [
+            -31779,
+            -31954,
+            -31751,
+            -31926
+          ],
+          "focused": false,
+          "role": "Button"
+        },
+        {
+          "rect": [
+            -30798,
+            -31954,
+            -30770,
+            -31926
+          ],
+          "focused": false,
+          "role": "Button"
+        },
+        {
+          "rect": [
+            -30768,
+            -31954,
+            -30740,
+            -31926
+          ],
+          "focused": false,
+          "role": "Button"
+        },
+        {
+          "rect": [
+            -30738,
+            -31954,
+            -30710,
+            -31926
+          ],
+          "focused": false,
+          "role": "Button"
+        },
+        {
+          "rect": [
+            -30708,
+            -31954,
+            -30680,
+            -31926
+          ],
+          "focused": false,
+          "role": "Button"
+        },
+        {
+          "rect": [
+            -30678,
+            -31954,
+            -30650,
+            -31926
+          ],
+          "focused": false,
+          "role": "Button"
+        },
+        {
+          "rect": [
+            5,
+            81,
+            1343,
+            762
+          ],
+          "focused": true,
+          "role": "Document"
+        },
+        {
+          "rect": [
+            -30809,
+            -31994,
+            -30781,
+            -31966
+          ],
+          "focused": false,
+          "role": "Button"
+        }
+      ],
+      "visited": 43,
+      "status": "available"
+    },
+    "seconds": 2.360815099964384,
+    "maximized": false,
+    "scope": "No Name, Value, Text, URL or content queries. No window switching or tab creation."
+  }
+]

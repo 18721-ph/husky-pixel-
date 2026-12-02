@@ -1,0 +1,10 @@
+{
+  "helper_seconds": 1.19,
+  "helper_peak_rss_mib": 95.15,
+  "combined_peak_rss_mib": 147.86,
+  "largest_process_cpu_seconds": 0.91,
+  "result": [
+    "available"
+  ],
+  "scope": "Forced helper startup with no shell targets; includes helper/compiler child memory. Real providers were not accessible."
+}

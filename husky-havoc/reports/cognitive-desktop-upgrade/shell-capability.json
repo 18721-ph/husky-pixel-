@@ -1,0 +1,15 @@
+{
+  "supported": true,
+  "items": 38,
+  "auto_arrange": false,
+  "spacing": [
+    75,
+    105
+  ],
+  "stable_pidl_identity": true,
+  "icon_bitmaps": 38,
+  "noop_position_call_verified": true,
+  "layout_unchanged": true,
+  "physical_rearrangement_tested": false,
+  "scope": "IFolderView SelectAndPositionItems to the same original coordinate. No selection flags, settings, files, or targets changed. Actual animated rearrangement remains unverified."
+}

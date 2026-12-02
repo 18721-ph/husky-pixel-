@@ -1,0 +1,338 @@
+[
+  {
+    "method": "MOUTH_DRAG",
+    "size": 64,
+    "direction": -1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "MOUTH_DRAG",
+    "size": 64,
+    "direction": 1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "MOUTH_DRAG",
+    "size": 128,
+    "direction": -1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "MOUTH_DRAG",
+    "size": 128,
+    "direction": 1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "MOUTH_DRAG",
+    "size": 256,
+    "direction": -1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "MOUTH_DRAG",
+    "size": 256,
+    "direction": 1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "HIND_LEG_PUSH",
+    "size": 64,
+    "direction": -1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "HIND_LEG_PUSH",
+    "size": 64,
+    "direction": 1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "HIND_LEG_PUSH",
+    "size": 128,
+    "direction": -1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "HIND_LEG_PUSH",
+    "size": 128,
+    "direction": 1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "HIND_LEG_PUSH",
+    "size": 256,
+    "direction": -1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "HIND_LEG_PUSH",
+    "size": 256,
+    "direction": 1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "HEAD_PUSH",
+    "size": 64,
+    "direction": -1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "HEAD_PUSH",
+    "size": 64,
+    "direction": 1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "HEAD_PUSH",
+    "size": 128,
+    "direction": -1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "HEAD_PUSH",
+    "size": 128,
+    "direction": 1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "HEAD_PUSH",
+    "size": 256,
+    "direction": -1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "HEAD_PUSH",
+    "size": 256,
+    "direction": 1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "GRAVITY_DROP",
+    "size": 64,
+    "direction": -1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "GRAVITY_DROP",
+    "size": 64,
+    "direction": 1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "GRAVITY_DROP",
+    "size": 128,
+    "direction": -1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "GRAVITY_DROP",
+    "size": 128,
+    "direction": 1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "GRAVITY_DROP",
+    "size": 256,
+    "direction": -1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "GRAVITY_DROP",
+    "size": 256,
+    "direction": 1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "PAW_ROLL",
+    "size": 64,
+    "direction": -1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "PAW_ROLL",
+    "size": 64,
+    "direction": 1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "PAW_ROLL",
+    "size": 128,
+    "direction": -1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "PAW_ROLL",
+    "size": 128,
+    "direction": 1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "PAW_ROLL",
+    "size": 256,
+    "direction": -1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "PAW_ROLL",
+    "size": 256,
+    "direction": 1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "UPRIGHT_CARRY",
+    "size": 64,
+    "direction": -1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "UPRIGHT_CARRY",
+    "size": 64,
+    "direction": 1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "UPRIGHT_CARRY",
+    "size": 128,
+    "direction": -1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "UPRIGHT_CARRY",
+    "size": 128,
+    "direction": 1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "UPRIGHT_CARRY",
+    "size": 256,
+    "direction": -1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "UPRIGHT_CARRY",
+    "size": 256,
+    "direction": 1,
+    "duration": 2.7,
+    "placement_error": 0
+  },
+  {
+    "method": "HEAVY_DRAG",
+    "size": 64,
+    "direction": -1,
+    "duration": 3.4222222222222225,
+    "placement_error": 0
+  },
+  {
+    "method": "HEAVY_DRAG",
+    "size": 64,
+    "direction": 1,
+    "duration": 3.4222222222222225,
+    "placement_error": 0
+  },
+  {
+    "method": "HEAVY_DRAG",
+    "size": 128,
+    "direction": -1,
+    "duration": 3.4222222222222225,
+    "placement_error": 0
+  },
+  {
+    "method": "HEAVY_DRAG",
+    "size": 128,
+    "direction": 1,
+    "duration": 3.4222222222222225,
+    "placement_error": 0
+  },
+  {
+    "method": "HEAVY_DRAG",
+    "size": 256,
+    "direction": -1,
+    "duration": 3.4222222222222225,
+    "placement_error": 0
+  },
+  {
+    "method": "HEAVY_DRAG",
+    "size": 256,
+    "direction": 1,
+    "duration": 3.4222222222222225,
+    "placement_error": 0
+  },
+  {
+    "method": "PRECISION_PLACE",
+    "size": 64,
+    "direction": -1,
+    "duration": 2.7,
+    "placement_error": 0.0
+  },
+  {
+    "method": "PRECISION_PLACE",
+    "size": 64,
+    "direction": 1,
+    "duration": 2.7,
+    "placement_error": 0.0
+  },
+  {
+    "method": "PRECISION_PLACE",
+    "size": 128,
+    "direction": -1,
+    "duration": 2.7,
+    "placement_error": 0.0
+  },
+  {
+    "method": "PRECISION_PLACE",
+    "size": 128,
+    "direction": 1,
+    "duration": 2.7,
+    "placement_error": 0.0
+  },
+  {
+    "method": "PRECISION_PLACE",
+    "size": 256,
+    "direction": -1,
+    "duration": 2.7,
+    "placement_error": 0.0
+  },
+  {
+    "method": "PRECISION_PLACE",
+    "size": 256,
+    "direction": 1,
+    "duration": 2.7,
+    "placement_error": 0.0
+  }
+]

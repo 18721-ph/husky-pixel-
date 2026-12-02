@@ -1,0 +1,1846 @@
+{
+  "schema_version": 1,
+  "coordinate_space": 256,
+  "animations": {
+    "idle": {
+      "loop": true,
+      "interruptible": true,
+      "recovery": "idle",
+      "transitions": [
+        "finished",
+        "land",
+        "surface_changed"
+      ],
+      "frames": [
+        {
+          "path": "frames/idle-00.png",
+          "duration_ms": 160,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/idle-01.png",
+          "duration_ms": 160,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/idle-02.png",
+          "duration_ms": 160,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/idle-03.png",
+          "duration_ms": 160,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/idle-04.png",
+          "duration_ms": 160,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/idle-05.png",
+          "duration_ms": 160,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        }
+      ]
+    },
+    "walk": {
+      "loop": true,
+      "interruptible": true,
+      "recovery": "idle",
+      "transitions": [
+        "finished",
+        "land",
+        "surface_changed"
+      ],
+      "frames": [
+        {
+          "path": "frames/walk-00.png",
+          "duration_ms": 100,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/walk-01.png",
+          "duration_ms": 100,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/walk-02.png",
+          "duration_ms": 100,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/walk-03.png",
+          "duration_ms": 100,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/walk-04.png",
+          "duration_ms": 100,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/walk-05.png",
+          "duration_ms": 100,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        }
+      ]
+    },
+    "trot": {
+      "loop": true,
+      "interruptible": true,
+      "recovery": "idle",
+      "transitions": [
+        "finished",
+        "land",
+        "surface_changed"
+      ],
+      "frames": [
+        {
+          "path": "frames/trot-00.png",
+          "duration_ms": 83,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/trot-01.png",
+          "duration_ms": 83,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/trot-02.png",
+          "duration_ms": 83,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/trot-03.png",
+          "duration_ms": 83,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/trot-04.png",
+          "duration_ms": 83,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/trot-05.png",
+          "duration_ms": 83,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        }
+      ]
+    },
+    "sprint": {
+      "loop": true,
+      "interruptible": true,
+      "recovery": "idle",
+      "transitions": [
+        "finished",
+        "land",
+        "surface_changed"
+      ],
+      "frames": [
+        {
+          "path": "frames/sprint-00.png",
+          "duration_ms": 67,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/sprint-01.png",
+          "duration_ms": 67,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/sprint-02.png",
+          "duration_ms": 67,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/sprint-03.png",
+          "duration_ms": 67,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/sprint-04.png",
+          "duration_ms": 67,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/sprint-05.png",
+          "duration_ms": 67,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        }
+      ]
+    },
+    "turn": {
+      "loop": false,
+      "interruptible": false,
+      "recovery": "idle",
+      "transitions": [
+        "finished",
+        "land",
+        "surface_changed"
+      ],
+      "frames": [
+        {
+          "path": "frames/turn-00.png",
+          "duration_ms": 100,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/turn-01.png",
+          "duration_ms": 100,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/turn-02.png",
+          "duration_ms": 100,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/turn-03.png",
+          "duration_ms": 100,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/turn-04.png",
+          "duration_ms": 100,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/turn-05.png",
+          "duration_ms": 100,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        }
+      ]
+    },
+    "jump": {
+      "loop": false,
+      "interruptible": false,
+      "recovery": "idle",
+      "transitions": [
+        "finished",
+        "land",
+        "surface_changed"
+      ],
+      "frames": [
+        {
+          "path": "frames/jump-00.png",
+          "duration_ms": 83,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/jump-01.png",
+          "duration_ms": 83,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/jump-02.png",
+          "duration_ms": 83,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": [
+            "takeoff"
+          ]
+        },
+        {
+          "path": "frames/jump-03.png",
+          "duration_ms": 83,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/jump-04.png",
+          "duration_ms": 83,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/jump-05.png",
+          "duration_ms": 83,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        }
+      ]
+    },
+    "fall": {
+      "loop": true,
+      "interruptible": true,
+      "recovery": "idle",
+      "transitions": [
+        "finished",
+        "land",
+        "surface_changed"
+      ],
+      "frames": [
+        {
+          "path": "frames/fall-00.png",
+          "duration_ms": 100,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/fall-01.png",
+          "duration_ms": 100,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/fall-02.png",
+          "duration_ms": 100,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/fall-03.png",
+          "duration_ms": 100,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/fall-04.png",
+          "duration_ms": 100,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/fall-05.png",
+          "duration_ms": 100,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        }
+      ]
+    },
+    "land": {
+      "loop": false,
+      "interruptible": false,
+      "recovery": "idle",
+      "transitions": [
+        "finished",
+        "land",
+        "surface_changed"
+      ],
+      "frames": [
+        {
+          "path": "frames/land-00.png",
+          "duration_ms": 83,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/land-01.png",
+          "duration_ms": 83,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/land-02.png",
+          "duration_ms": 83,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/land-03.png",
+          "duration_ms": 83,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/land-04.png",
+          "duration_ms": 83,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/land-05.png",
+          "duration_ms": 83,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        }
+      ]
+    },
+    "sit": {
+      "loop": false,
+      "interruptible": true,
+      "recovery": "idle",
+      "transitions": [
+        "finished",
+        "land",
+        "surface_changed"
+      ],
+      "frames": [
+        {
+          "path": "frames/sit-00.png",
+          "duration_ms": 100,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/sit-01.png",
+          "duration_ms": 100,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/sit-02.png",
+          "duration_ms": 100,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/sit-03.png",
+          "duration_ms": 100,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/sit-04.png",
+          "duration_ms": 100,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/sit-05.png",
+          "duration_ms": 100,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        }
+      ]
+    },
+    "sleep": {
+      "loop": true,
+      "interruptible": true,
+      "recovery": "idle",
+      "transitions": [
+        "finished",
+        "land",
+        "surface_changed"
+      ],
+      "frames": [
+        {
+          "path": "frames/sleep-00.png",
+          "duration_ms": 240,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/sleep-01.png",
+          "duration_ms": 240,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/sleep-02.png",
+          "duration_ms": 240,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/sleep-03.png",
+          "duration_ms": 240,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/sleep-04.png",
+          "duration_ms": 240,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/sleep-05.png",
+          "duration_ms": 240,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        }
+      ]
+    },
+    "stretch": {
+      "loop": false,
+      "interruptible": false,
+      "recovery": "idle",
+      "transitions": [
+        "finished",
+        "land",
+        "surface_changed"
+      ],
+      "frames": [
+        {
+          "path": "frames/stretch-00.png",
+          "duration_ms": 150,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/stretch-01.png",
+          "duration_ms": 150,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/stretch-02.png",
+          "duration_ms": 150,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/stretch-03.png",
+          "duration_ms": 150,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/stretch-04.png",
+          "duration_ms": 150,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/stretch-05.png",
+          "duration_ms": 150,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        }
+      ]
+    },
+    "yawn": {
+      "loop": false,
+      "interruptible": false,
+      "recovery": "idle",
+      "transitions": [
+        "finished",
+        "land",
+        "surface_changed"
+      ],
+      "frames": [
+        {
+          "path": "frames/yawn-00.png",
+          "duration_ms": 180,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/yawn-01.png",
+          "duration_ms": 180,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/yawn-02.png",
+          "duration_ms": 180,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/yawn-03.png",
+          "duration_ms": 180,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/yawn-04.png",
+          "duration_ms": 180,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/yawn-05.png",
+          "duration_ms": 180,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        }
+      ]
+    },
+    "chase": {
+      "loop": false,
+      "interruptible": false,
+      "recovery": "idle",
+      "transitions": [
+        "finished",
+        "land",
+        "surface_changed"
+      ],
+      "frames": [
+        {
+          "path": "frames/chase-00.png",
+          "duration_ms": 110,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/chase-01.png",
+          "duration_ms": 110,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/chase-02.png",
+          "duration_ms": 110,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/chase-03.png",
+          "duration_ms": 110,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/chase-04.png",
+          "duration_ms": 110,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/chase-05.png",
+          "duration_ms": 110,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        }
+      ]
+    },
+    "backflip": {
+      "loop": false,
+      "interruptible": false,
+      "recovery": "idle",
+      "transitions": [
+        "finished",
+        "land",
+        "surface_changed"
+      ],
+      "frames": [
+        {
+          "path": "frames/backflip-00.png",
+          "duration_ms": 160,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/backflip-01.png",
+          "duration_ms": 160,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/backflip-02.png",
+          "duration_ms": 160,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": [
+            "takeoff"
+          ]
+        },
+        {
+          "path": "frames/backflip-03.png",
+          "duration_ms": 160,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/backflip-04.png",
+          "duration_ms": 160,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/backflip-05.png",
+          "duration_ms": 160,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        }
+      ]
+    },
+    "hang": {
+      "loop": true,
+      "interruptible": true,
+      "recovery": "idle",
+      "transitions": [
+        "finished",
+        "land",
+        "surface_changed"
+      ],
+      "frames": [
+        {
+          "path": "frames/hang-00.png",
+          "duration_ms": 150,
+          "anchor": [
+            128,
+            70
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/hang-01.png",
+          "duration_ms": 150,
+          "anchor": [
+            128,
+            70
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/hang-02.png",
+          "duration_ms": 150,
+          "anchor": [
+            128,
+            70
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/hang-03.png",
+          "duration_ms": 150,
+          "anchor": [
+            128,
+            70
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/hang-04.png",
+          "duration_ms": 150,
+          "anchor": [
+            128,
+            70
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/hang-05.png",
+          "duration_ms": 150,
+          "anchor": [
+            128,
+            70
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        }
+      ]
+    },
+    "climb": {
+      "loop": true,
+      "interruptible": true,
+      "recovery": "idle",
+      "transitions": [
+        "finished",
+        "land",
+        "surface_changed"
+      ],
+      "frames": [
+        {
+          "path": "frames/climb-00.png",
+          "duration_ms": 120,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/climb-01.png",
+          "duration_ms": 120,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/climb-02.png",
+          "duration_ms": 120,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/climb-03.png",
+          "duration_ms": 120,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/climb-04.png",
+          "duration_ms": 120,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/climb-05.png",
+          "duration_ms": 120,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        }
+      ]
+    },
+    "expressions": {
+      "loop": false,
+      "interruptible": true,
+      "recovery": "idle",
+      "transitions": [
+        "finished",
+        "land",
+        "surface_changed"
+      ],
+      "frames": [
+        {
+          "path": "frames/expressions-00.png",
+          "duration_ms": 250,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/expressions-01.png",
+          "duration_ms": 250,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/expressions-02.png",
+          "duration_ms": 250,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/expressions-03.png",
+          "duration_ms": 250,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/expressions-04.png",
+          "duration_ms": 250,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/expressions-05.png",
+          "duration_ms": 250,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        }
+      ]
+    },
+    "peek": {
+      "loop": false,
+      "interruptible": true,
+      "recovery": "idle",
+      "transitions": [
+        "finished",
+        "land",
+        "surface_changed"
+      ],
+      "frames": [
+        {
+          "path": "frames/peek-00.png",
+          "duration_ms": 150,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/peek-01.png",
+          "duration_ms": 150,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/peek-02.png",
+          "duration_ms": 150,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/peek-03.png",
+          "duration_ms": 150,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/peek-04.png",
+          "duration_ms": 150,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        },
+        {
+          "path": "frames/peek-05.png",
+          "duration_ms": 150,
+          "anchor": [
+            128,
+            232
+          ],
+          "bounds": [
+            20,
+            16,
+            236,
+            232
+          ],
+          "events": []
+        }
+      ]
+    }
+  }
+}

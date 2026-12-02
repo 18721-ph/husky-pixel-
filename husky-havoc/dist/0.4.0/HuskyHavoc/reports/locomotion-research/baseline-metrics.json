@@ -1,0 +1,59 @@
+{
+  "source": "Unmodified 0.3 Companion.tick, isolated Qt instance; simulated time, no desktop capture",
+  "cases": [
+    {
+      "case": "walk-1",
+      "peak_acceleration": 2700.0,
+      "peak_jerk": 162000.0,
+      "minimum_boundary_distance": 0.0,
+      "final_action": "idle",
+      "final_velocity": 0
+    },
+    {
+      "case": "walk1",
+      "peak_acceleration": 2700.0,
+      "peak_jerk": 162000.0,
+      "minimum_boundary_distance": 0.0,
+      "final_action": "idle",
+      "final_velocity": 0
+    },
+    {
+      "case": "trot-1",
+      "peak_acceleration": 5700.0,
+      "peak_jerk": 342000.0,
+      "minimum_boundary_distance": 0.0,
+      "final_action": "idle",
+      "final_velocity": 0
+    },
+    {
+      "case": "trot1",
+      "peak_acceleration": 5700.0,
+      "peak_jerk": 342000.0,
+      "minimum_boundary_distance": 0.0,
+      "final_action": "idle",
+      "final_velocity": 0
+    },
+    {
+      "case": "sprint-1",
+      "peak_acceleration": 13200.0,
+      "peak_jerk": 792000.0,
+      "minimum_boundary_distance": 0.0,
+      "final_action": "idle",
+      "final_velocity": 0
+    },
+    {
+      "case": "sprint1",
+      "peak_acceleration": 13200.0,
+      "peak_jerk": 792000.0,
+      "minimum_boundary_distance": 0.0,
+      "final_action": "idle",
+      "final_velocity": 0
+    }
+  ],
+  "notes": [
+    "Physics sets vx to zero at collision; facing changes in the same substep.",
+    "The original turn clip recovers to idle, not the previous gait.",
+    "Fixed steps prevent positional penetration of the conservative collider, but collision acceleration/jerk are impulsive.",
+    "No calibrated individual-paw tracks exist. Ground anchor is not a footsliding measurement."
+  ]
+}

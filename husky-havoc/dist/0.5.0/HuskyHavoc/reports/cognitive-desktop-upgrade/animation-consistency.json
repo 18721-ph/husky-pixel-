@@ -1,0 +1,379 @@
+{
+  "original_assets_modified": false,
+  "sheet_size": [
+    1536,
+    1024
+  ],
+  "frames": [
+    {
+      "path": "bipedal/frames/00.png",
+      "duration_ms": 80,
+      "anchor": [
+        128,
+        236
+      ],
+      "bounds": [
+        44,
+        31,
+        227,
+        237
+      ],
+      "sha256": "3d1a119da7926c07ae844086502285cccb83f1b0c06fabe972fca5a1d8f9e80c"
+    },
+    {
+      "path": "bipedal/frames/01.png",
+      "duration_ms": 80,
+      "anchor": [
+        128,
+        236
+      ],
+      "bounds": [
+        45,
+        46,
+        228,
+        237
+      ],
+      "sha256": "b49b67458e7c9adc880e28edd9aa0ca606a91a4d58923d613bb4ff5ff3bc4911"
+    },
+    {
+      "path": "bipedal/frames/02.png",
+      "duration_ms": 80,
+      "anchor": [
+        128,
+        236
+      ],
+      "bounds": [
+        38,
+        67,
+        228,
+        237
+      ],
+      "sha256": "181c5bde169da93727a1cb41c5872dbb0e504db390e528381d9b06b3e5c141a8"
+    },
+    {
+      "path": "bipedal/frames/03.png",
+      "duration_ms": 80,
+      "anchor": [
+        128,
+        236
+      ],
+      "bounds": [
+        35,
+        67,
+        230,
+        237
+      ],
+      "sha256": "8391660ca2f065fa8cca6cdef4ec734cf17492793c805deaf54b22d09b2469ea"
+    },
+    {
+      "path": "bipedal/frames/04.png",
+      "duration_ms": 80,
+      "anchor": [
+        128,
+        235
+      ],
+      "bounds": [
+        32,
+        40,
+        225,
+        236
+      ],
+      "sha256": "d9fffc466930ef4475c527e733e20a0c8d89f38deee02513f227a92b28d81126"
+    },
+    {
+      "path": "bipedal/frames/05.png",
+      "duration_ms": 80,
+      "anchor": [
+        128,
+        235
+      ],
+      "bounds": [
+        34,
+        29,
+        225,
+        236
+      ],
+      "sha256": "58872d90f73f5c9cfe10a79cdfd9000b6a351201d9b0c2c4a022b2da9c82e116"
+    },
+    {
+      "path": "bipedal/frames/06.png",
+      "duration_ms": 80,
+      "anchor": [
+        128,
+        236
+      ],
+      "bounds": [
+        33,
+        17,
+        225,
+        237
+      ],
+      "sha256": "1d40a115dc44a405886caec9280d7d540a2b4fdb0128b44322212fc28e3c0050"
+    },
+    {
+      "path": "bipedal/frames/07.png",
+      "duration_ms": 80,
+      "anchor": [
+        128,
+        236
+      ],
+      "bounds": [
+        33,
+        8,
+        226,
+        237
+      ],
+      "sha256": "c8fd54a6f8c198c375d6a0fd5680b18ea33a980abd791f29639a66b64a119c79"
+    },
+    {
+      "path": "bipedal/frames/08.png",
+      "duration_ms": 80,
+      "anchor": [
+        128,
+        236
+      ],
+      "bounds": [
+        30,
+        4,
+        224,
+        237
+      ],
+      "sha256": "0dcab482036c6b7a3b119734cc586b5d1008d7aac0842f6d2c026e32e75f6055"
+    },
+    {
+      "path": "bipedal/frames/09.png",
+      "duration_ms": 80,
+      "anchor": [
+        128,
+        236
+      ],
+      "bounds": [
+        28,
+        4,
+        226,
+        237
+      ],
+      "sha256": "69b57666ff8ed528164a8e6846589183bcf6a8da5ea0e0ee4963594a5b738af4"
+    },
+    {
+      "path": "bipedal/frames/10.png",
+      "duration_ms": 80,
+      "anchor": [
+        128,
+        236
+      ],
+      "bounds": [
+        28,
+        1,
+        231,
+        237
+      ],
+      "sha256": "ad75e4f2868e69fa7f31846b761a6fb65b5898f4a91a4d4586073375cb9953b9"
+    },
+    {
+      "path": "bipedal/frames/11.png",
+      "duration_ms": 80,
+      "anchor": [
+        128,
+        236
+      ],
+      "bounds": [
+        28,
+        1,
+        231,
+        237
+      ],
+      "sha256": "551c842987f080ffd54cc9810e2380cdfc9763750e0c04e44e81e6144cb2c32a"
+    },
+    {
+      "path": "bipedal/frames/12.png",
+      "duration_ms": 80,
+      "anchor": [
+        128,
+        236
+      ],
+      "bounds": [
+        29,
+        1,
+        234,
+        237
+      ],
+      "sha256": "9cdc3f6ee649b615f856cfa9714f8ba12ef38a02a9fd8ce35ce4a9775bdd9c0a"
+    },
+    {
+      "path": "bipedal/frames/13.png",
+      "duration_ms": 80,
+      "anchor": [
+        128,
+        236
+      ],
+      "bounds": [
+        28,
+        1,
+        232,
+        237
+      ],
+      "sha256": "ecf0bf52189c29f95fd667a0ea7405aee8181d974033c971f7c1d882097c0af8"
+    },
+    {
+      "path": "bipedal/frames/14.png",
+      "duration_ms": 80,
+      "anchor": [
+        128,
+        236
+      ],
+      "bounds": [
+        28,
+        1,
+        232,
+        237
+      ],
+      "sha256": "0a3157991d011d8d9c34941daa7c99cda1b8263f0bf671828474d4af0faab956"
+    },
+    {
+      "path": "bipedal/frames/15.png",
+      "duration_ms": 80,
+      "anchor": [
+        128,
+        236
+      ],
+      "bounds": [
+        28,
+        1,
+        232,
+        237
+      ],
+      "sha256": "ecb7b4ff3ae513521407b298f707b74151771bfb995d2a51aa00d1303cb71eec"
+    },
+    {
+      "path": "bipedal/frames/16.png",
+      "duration_ms": 80,
+      "anchor": [
+        128,
+        236
+      ],
+      "bounds": [
+        28,
+        1,
+        233,
+        237
+      ],
+      "sha256": "4ebdcd5aa463bb168d0a4b190d7c6d6f2cb14fbc62285702e890efb73544fd28"
+    },
+    {
+      "path": "bipedal/frames/17.png",
+      "duration_ms": 80,
+      "anchor": [
+        128,
+        236
+      ],
+      "bounds": [
+        31,
+        1,
+        231,
+        237
+      ],
+      "sha256": "62d101c2cd1a219dc259630b0ec0569d7b659a3b3ca4635dbb7d5138b35d8175"
+    },
+    {
+      "path": "bipedal/frames/18.png",
+      "duration_ms": 80,
+      "anchor": [
+        128,
+        235
+      ],
+      "bounds": [
+        30,
+        6,
+        235,
+        236
+      ],
+      "sha256": "cdc5f40970d95f2ea63be968c0f1e44e49f3bbcc22b9c4f5c092e1af2cb8f4be"
+    },
+    {
+      "path": "bipedal/frames/19.png",
+      "duration_ms": 80,
+      "anchor": [
+        128,
+        235
+      ],
+      "bounds": [
+        26,
+        10,
+        232,
+        236
+      ],
+      "sha256": "d8720df52ab2718b809d293551ae11bf2ae947a12cbc19c558458e6c785a81b8"
+    },
+    {
+      "path": "bipedal/frames/20.png",
+      "duration_ms": 80,
+      "anchor": [
+        128,
+        236
+      ],
+      "bounds": [
+        24,
+        23,
+        216,
+        237
+      ],
+      "sha256": "25c5d3c1113dc3e1a1abca67c7affaf596acd3a8be0cc79118b4edd8340d5a87"
+    },
+    {
+      "path": "bipedal/frames/21.png",
+      "duration_ms": 80,
+      "anchor": [
+        128,
+        236
+      ],
+      "bounds": [
+        18,
+        38,
+        212,
+        237
+      ],
+      "sha256": "ad214649de3eca4d7cc036e7734a083eeb91079d14845118378fd3f8dc418161"
+    },
+    {
+      "path": "bipedal/frames/22.png",
+      "duration_ms": 80,
+      "anchor": [
+        128,
+        237
+      ],
+      "bounds": [
+        22,
+        40,
+        218,
+        238
+      ],
+      "sha256": "0788374315ae97387f3bafea2404815ec36d96a2d13f3a55525d41b1165f4b38"
+    },
+    {
+      "path": "bipedal/frames/23.png",
+      "duration_ms": 80,
+      "anchor": [
+        128,
+        237
+      ],
+      "bounds": [
+        27,
+        38,
+        224,
+        238
+      ],
+      "sha256": "b977dd29699034ec0f09d68576be1840951eb212ff7c7e97850c78cd3598d115"
+    }
+  ],
+  "alpha_range": [
+    0,
+    254
+  ],
+  "duration_seconds": 1.92,
+  "foot_anchor_range": [
+    235,
+    237
+  ],
+  "runtime_gate": "reviewed short stunt; prolonged bipedal walking excluded"
+}

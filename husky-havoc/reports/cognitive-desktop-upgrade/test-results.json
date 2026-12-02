@@ -1,0 +1,7 @@
+{
+  "command": ".venv/Scripts/python.exe -m unittest discover -s tests -q",
+  "tests": 92,
+  "passed": 92,
+  "seconds": 25.13,
+  "scope": "Automated source tests including mocked transactions, scheduler, native Qt runtime, inherited locomotion/physics/desktop tests. No real rearrangement."
+}

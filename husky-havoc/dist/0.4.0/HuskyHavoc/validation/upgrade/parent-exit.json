@@ -1,0 +1,14 @@
+[
+  {
+    "launcher": "powershell",
+    "parent_exited": true,
+    "child_alive_after_parent_exit": true,
+    "child_completed_smoke_lifetime": true
+  },
+  {
+    "launcher": "cmd",
+    "parent_exited": true,
+    "child_alive_after_parent_exit": true,
+    "child_completed_smoke_lifetime": true
+  }
+]

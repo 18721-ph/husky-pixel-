@@ -1,0 +1,5 @@
+# Additive animation consistency
+
+Approved files remain unchanged. Twenty-four separate 256×256 frames add a 1.92-second rear/reach/balance/recovery stunt, rendered at the selected pet size. Upright duration is short; sustained human-like walking is not enabled. Feet anchors span source y=235–237; alpha and opaque cell bounds are checked, with hashes in additive-assets/manifest.json. Initial candidate row bleed was rejected; registered-sheet.png supplies runtime frames.
+
+Visual identity review used the approved turn-contact reference on dark/cyan backgrounds. This is a qualitative developer review, not blinded user approval, motion capture or anatomical certification. [Canine sit-to-stand research](https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2018.00162/full) motivates hind-limb support and a short transition; it does not establish the plausibility of sustained bipedal walking. The source prompt brief and tool provenance are in ../../additive-assets/PROVENANCE.md.

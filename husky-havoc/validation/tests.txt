@@ -1,0 +1,18 @@
+test_animation_clock_is_render_rate_independent (test_core.AnimationTests.test_animation_clock_is_render_rate_independent) ... ok
+test_loops_and_distinct_frame_content (test_core.AnimationTests.test_loops_and_distinct_frame_content) ... ok
+test_takeoff_event_and_noninterruptible_stunt (test_core.AnimationTests.test_takeoff_event_and_noninterruptible_stunt) ... ok
+test_airborne_has_no_random_actions (test_core.SimulationTests.test_airborne_has_no_random_actions) ... ok
+test_behaviour_cooldowns_and_history (test_core.SimulationTests.test_behaviour_cooldowns_and_history) ... ok
+test_every_personality_parameter_changes_probabilities (test_core.SimulationTests.test_every_personality_parameter_changes_probabilities) ... ok
+test_jump_lands_once (test_core.SimulationTests.test_jump_lands_once) ... ok
+test_long_random_simulation_remains_visible (test_core.SimulationTests.test_long_random_simulation_remains_visible) ... ok
+test_settings_atomic_roundtrip_and_corruption (test_core.SimulationTests.test_settings_atomic_roundtrip_and_corruption) ... ok
+test_wall_climb_and_drop (test_core.SimulationTests.test_wall_climb_and_drop) ... ok
+test_climb_hang_fall_recovery (test_integration.RuntimeTests.test_climb_hang_fall_recovery) ... ok
+test_fullscreen_and_pause_do_not_advance (test_integration.RuntimeTests.test_fullscreen_and_pause_do_not_advance) ... ok
+test_jump_backflip_and_drag_recover (test_integration.RuntimeTests.test_jump_backflip_and_drag_recover) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 2.894s
+
+OK

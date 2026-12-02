@@ -1,0 +1,56 @@
+{
+  "source": "Integrated 0.4 Companion.tick, isolated Qt instance; simulated time, no desktop capture",
+  "cases": [
+    {
+      "case": "walk-1",
+      "peak_acceleration": 166.13896392466856,
+      "peak_jerk": 1006.9237145983072,
+      "minimum_boundary_distance": 8.339485220013792,
+      "final_action": "walk",
+      "final_velocity": 45.0
+    },
+    {
+      "case": "walk1",
+      "peak_acceleration": 166.13896392466856,
+      "peak_jerk": 1006.9237145983072,
+      "minimum_boundary_distance": 8.339485220014467,
+      "final_action": "walk",
+      "final_velocity": -45.0
+    },
+    {
+      "case": "trot-1",
+      "peak_acceleration": 323.6654273537018,
+      "peak_jerk": 1808.1642875034618,
+      "minimum_boundary_distance": 12.916666666666792,
+      "final_action": "trot",
+      "final_velocity": 95.0
+    },
+    {
+      "case": "trot1",
+      "peak_acceleration": 323.6654273537018,
+      "peak_jerk": 1808.1642875034618,
+      "minimum_boundary_distance": 12.91666666666083,
+      "final_action": "trot",
+      "final_velocity": -95.0
+    },
+    {
+      "case": "sprint-1",
+      "peak_acceleration": 748.1654764524823,
+      "peak_jerk": 4170.935500762692,
+      "minimum_boundary_distance": 18.774867881522972,
+      "final_action": "sprint",
+      "final_velocity": 220.0
+    },
+    {
+      "case": "sprint1",
+      "peak_acceleration": 748.1654764524823,
+      "peak_jerk": 4170.935500762692,
+      "minimum_boundary_distance": 18.774867881523505,
+      "final_action": "sprint",
+      "final_velocity": -220.0
+    }
+  ],
+  "notes": [
+    "Same six approaches and 60 Hz observation as the pre-change baseline. Full six-second trace includes ordinary post-turn stopping; jerk bounds apply only to feasible planned turns."
+  ]
+}
