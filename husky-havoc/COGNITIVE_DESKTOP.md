@@ -1,3 +1,5 @@
+> Updated in 0.5.1: touch-to-move, virtual UI platforms and icon parkour are removed. See [current cleanup guide](CLEANUP_0_5_1.md); older descriptions below are historical.
+
 # Husky Havoc 0.5.0
 
 Launch the portable executable:

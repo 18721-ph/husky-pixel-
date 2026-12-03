@@ -1,3 +1,5 @@
+> Updated in 0.5.1: touch-to-move, virtual UI platforms and icon parkour are removed. See [current cleanup guide](CLEANUP_0_5_1.md); older descriptions below are historical.
+
 # 0.3.0 approved defaults
 
 Cursor reactions, click stunts, petting and occasional chasing remain enabled. Dragging is optional and **off** by default. Cursor and petting sensitivity start at **60%**; sound stays **off**. Pre-0.3 settings migrate once to these requested values, while an existing Ghost preference remains respected. Later choices persist.

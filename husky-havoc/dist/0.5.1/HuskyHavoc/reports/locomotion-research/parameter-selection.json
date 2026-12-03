@@ -1,0 +1,18 @@
+{
+  "selected_candidate": "G",
+  "parameters": {
+    "brake": 0.55,
+    "turn": 0.3,
+    "departure": 0.55,
+    "margin": 0.04,
+    "phase_tolerance": 2,
+    "anticipation": 0.05,
+    "max_acceleration": 1600,
+    "max_jerk": 24000
+  },
+  "grid_count": 27,
+  "runs_per_candidate": 120,
+  "selection_valid": true,
+  "method": "Reject penetration >0.5 logical px, oscillation, contact errors; require six turn poses >=40ms each, then minimize p95 jerk/10000 + 2*p95 duration. Visual review follows; no human preference score inferred.",
+  "score": 6.135930888697095
+}

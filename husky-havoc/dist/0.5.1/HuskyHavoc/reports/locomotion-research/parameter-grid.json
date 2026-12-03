@@ -1,0 +1,2297 @@
+[
+  {
+    "parameters": {
+      "brake": 0.25,
+      "turn": 0.18,
+      "departure": 0.25,
+      "margin": 0.04,
+      "phase_tolerance": 2,
+      "anticipation": 0.05,
+      "max_acceleration": 1600,
+      "max_jerk": 24000
+    },
+    "valid": true,
+    "pose_readability": false,
+    "cost": 10.690380444444449,
+    "summary": {
+      "completed": {
+        "median": 1.0,
+        "p95": 1,
+        "max": 1
+      },
+      "completion_seconds": {
+        "median": 0.8083333333333305,
+        "p95": 1.1583333333333306,
+        "max": 1.40833333333333
+      },
+      "peak_acceleration": {
+        "median": 710.3917037037047,
+        "p95": 3197.7457179675775,
+        "max": 3197.7457179675775
+      },
+      "peak_jerk": {
+        "median": 8724.80000000127,
+        "p95": 83737.13777777787,
+        "max": 174797.33933392298
+      },
+      "velocity_discontinuity": {
+        "median": 5.919930864197539,
+        "p95": 26.647880983063146,
+        "max": 26.647880983063146
+      },
+      "boundary_penetration": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "emergency_clamps": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "facing_velocity_inconsistency": {
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "unintended_reversals": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "animation_restarts": {
+        "median": 2.0,
+        "p95": 2,
+        "max": 2
+      },
+      "ground_anchor_displacement": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "frame_time_max": {
+        "median": 0.025,
+        "p95": 0.07,
+        "max": 0.07
+      },
+      "frame_time_min": {
+        "median": 0.011805555555555555,
+        "p95": 0.03333333333333333,
+        "max": 0.03333333333333333
+      },
+      "foot_sliding": "Not quantitatively calibrated; visual/approximate only",
+      "successful_runs": 120,
+      "valid_runs": 120
+    }
+  },
+  {
+    "parameters": {
+      "brake": 0.25,
+      "turn": 0.18,
+      "departure": 0.25,
+      "margin": 0.08,
+      "phase_tolerance": 2,
+      "anticipation": 0.05,
+      "max_acceleration": 1600,
+      "max_jerk": 24000
+    },
+    "valid": true,
+    "pose_readability": false,
+    "cost": 10.690380444444449,
+    "summary": {
+      "completed": {
+        "median": 1.0,
+        "p95": 1,
+        "max": 1
+      },
+      "completion_seconds": {
+        "median": 0.8083333333333305,
+        "p95": 1.1583333333333306,
+        "max": 1.4166666666666636
+      },
+      "peak_acceleration": {
+        "median": 710.3917037037047,
+        "p95": 3197.7457179675775,
+        "max": 3197.7457179675775
+      },
+      "peak_jerk": {
+        "median": 8724.80000000127,
+        "p95": 83737.13777777787,
+        "max": 174797.33933392298
+      },
+      "velocity_discontinuity": {
+        "median": 5.919930864197539,
+        "p95": 26.647880983063146,
+        "max": 26.647880983063146
+      },
+      "boundary_penetration": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "emergency_clamps": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "facing_velocity_inconsistency": {
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "unintended_reversals": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "animation_restarts": {
+        "median": 2.0,
+        "p95": 2,
+        "max": 2
+      },
+      "ground_anchor_displacement": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "frame_time_max": {
+        "median": 0.025,
+        "p95": 0.07,
+        "max": 0.07
+      },
+      "frame_time_min": {
+        "median": 0.011805555555555555,
+        "p95": 0.03333333333333333,
+        "max": 0.03333333333333333
+      },
+      "foot_sliding": "Not quantitatively calibrated; visual/approximate only",
+      "successful_runs": 120,
+      "valid_runs": 120
+    }
+  },
+  {
+    "parameters": {
+      "brake": 0.25,
+      "turn": 0.18,
+      "departure": 0.25,
+      "margin": 0.12,
+      "phase_tolerance": 2,
+      "anticipation": 0.05,
+      "max_acceleration": 1600,
+      "max_jerk": 24000
+    },
+    "valid": true,
+    "pose_readability": false,
+    "cost": 10.690380444444449,
+    "summary": {
+      "completed": {
+        "median": 1.0,
+        "p95": 1,
+        "max": 1
+      },
+      "completion_seconds": {
+        "median": 0.8083333333333305,
+        "p95": 1.1583333333333306,
+        "max": 1.2916666666666634
+      },
+      "peak_acceleration": {
+        "median": 710.3917037037047,
+        "p95": 3197.7457179675775,
+        "max": 3197.7457179675775
+      },
+      "peak_jerk": {
+        "median": 8724.80000000127,
+        "p95": 83737.13777777787,
+        "max": 174797.33933392298
+      },
+      "velocity_discontinuity": {
+        "median": 5.919930864197539,
+        "p95": 26.647880983063146,
+        "max": 26.647880983063146
+      },
+      "boundary_penetration": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "emergency_clamps": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "facing_velocity_inconsistency": {
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "unintended_reversals": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "animation_restarts": {
+        "median": 2.0,
+        "p95": 2,
+        "max": 2
+      },
+      "ground_anchor_displacement": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "frame_time_max": {
+        "median": 0.025,
+        "p95": 0.07,
+        "max": 0.07
+      },
+      "frame_time_min": {
+        "median": 0.011805555555555555,
+        "p95": 0.03333333333333333,
+        "max": 0.03333333333333333
+      },
+      "foot_sliding": "Not quantitatively calibrated; visual/approximate only",
+      "successful_runs": 120,
+      "valid_runs": 120
+    }
+  },
+  {
+    "parameters": {
+      "brake": 0.25,
+      "turn": 0.3,
+      "departure": 0.25,
+      "margin": 0.04,
+      "phase_tolerance": 2,
+      "anticipation": 0.05,
+      "max_acceleration": 1600,
+      "max_jerk": 24000
+    },
+    "valid": true,
+    "pose_readability": true,
+    "cost": 10.923713777777781,
+    "summary": {
+      "completed": {
+        "median": 1.0,
+        "p95": 1,
+        "max": 1
+      },
+      "completion_seconds": {
+        "median": 0.9249999999999969,
+        "p95": 1.2749999999999968,
+        "max": 1.5249999999999964
+      },
+      "peak_acceleration": {
+        "median": 710.3917037037047,
+        "p95": 3197.7457179675775,
+        "max": 3197.7457179675775
+      },
+      "peak_jerk": {
+        "median": 8724.80000000127,
+        "p95": 83737.13777777787,
+        "max": 174797.33933392298
+      },
+      "velocity_discontinuity": {
+        "median": 5.919930864197539,
+        "p95": 26.647880983063146,
+        "max": 26.647880983063146
+      },
+      "boundary_penetration": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "emergency_clamps": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "facing_velocity_inconsistency": {
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "unintended_reversals": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "animation_restarts": {
+        "median": 2.0,
+        "p95": 2,
+        "max": 2
+      },
+      "ground_anchor_displacement": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "frame_time_max": {
+        "median": 0.025,
+        "p95": 0.07,
+        "max": 0.07
+      },
+      "frame_time_min": {
+        "median": 0.011805555555555555,
+        "p95": 0.03333333333333333,
+        "max": 0.03333333333333333
+      },
+      "foot_sliding": "Not quantitatively calibrated; visual/approximate only",
+      "successful_runs": 120,
+      "valid_runs": 120
+    }
+  },
+  {
+    "parameters": {
+      "brake": 0.25,
+      "turn": 0.3,
+      "departure": 0.25,
+      "margin": 0.08,
+      "phase_tolerance": 2,
+      "anticipation": 0.05,
+      "max_acceleration": 1600,
+      "max_jerk": 24000
+    },
+    "valid": true,
+    "pose_readability": true,
+    "cost": 10.923713777777781,
+    "summary": {
+      "completed": {
+        "median": 1.0,
+        "p95": 1,
+        "max": 1
+      },
+      "completion_seconds": {
+        "median": 0.9249999999999969,
+        "p95": 1.2749999999999968,
+        "max": 1.5333333333333299
+      },
+      "peak_acceleration": {
+        "median": 710.3917037037047,
+        "p95": 3197.7457179675775,
+        "max": 3197.7457179675775
+      },
+      "peak_jerk": {
+        "median": 8724.80000000127,
+        "p95": 83737.13777777787,
+        "max": 174797.33933392298
+      },
+      "velocity_discontinuity": {
+        "median": 5.919930864197539,
+        "p95": 26.647880983063146,
+        "max": 26.647880983063146
+      },
+      "boundary_penetration": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "emergency_clamps": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "facing_velocity_inconsistency": {
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "unintended_reversals": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "animation_restarts": {
+        "median": 2.0,
+        "p95": 2,
+        "max": 2
+      },
+      "ground_anchor_displacement": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "frame_time_max": {
+        "median": 0.025,
+        "p95": 0.07,
+        "max": 0.07
+      },
+      "frame_time_min": {
+        "median": 0.011805555555555555,
+        "p95": 0.03333333333333333,
+        "max": 0.03333333333333333
+      },
+      "foot_sliding": "Not quantitatively calibrated; visual/approximate only",
+      "successful_runs": 120,
+      "valid_runs": 120
+    }
+  },
+  {
+    "parameters": {
+      "brake": 0.25,
+      "turn": 0.3,
+      "departure": 0.25,
+      "margin": 0.12,
+      "phase_tolerance": 2,
+      "anticipation": 0.05,
+      "max_acceleration": 1600,
+      "max_jerk": 24000
+    },
+    "valid": true,
+    "pose_readability": true,
+    "cost": 10.923713777777781,
+    "summary": {
+      "completed": {
+        "median": 1.0,
+        "p95": 1,
+        "max": 1
+      },
+      "completion_seconds": {
+        "median": 0.9249999999999969,
+        "p95": 1.2749999999999968,
+        "max": 1.4083333333333297
+      },
+      "peak_acceleration": {
+        "median": 710.3917037037047,
+        "p95": 3197.7457179675775,
+        "max": 3197.7457179675775
+      },
+      "peak_jerk": {
+        "median": 8724.80000000127,
+        "p95": 83737.13777777787,
+        "max": 174797.33933392298
+      },
+      "velocity_discontinuity": {
+        "median": 5.919930864197539,
+        "p95": 26.647880983063146,
+        "max": 26.647880983063146
+      },
+      "boundary_penetration": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "emergency_clamps": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "facing_velocity_inconsistency": {
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "unintended_reversals": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "animation_restarts": {
+        "median": 2.0,
+        "p95": 2,
+        "max": 2
+      },
+      "ground_anchor_displacement": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "frame_time_max": {
+        "median": 0.025,
+        "p95": 0.07,
+        "max": 0.07
+      },
+      "frame_time_min": {
+        "median": 0.011805555555555555,
+        "p95": 0.03333333333333333,
+        "max": 0.03333333333333333
+      },
+      "foot_sliding": "Not quantitatively calibrated; visual/approximate only",
+      "successful_runs": 120,
+      "valid_runs": 120
+    }
+  },
+  {
+    "parameters": {
+      "brake": 0.25,
+      "turn": 0.42,
+      "departure": 0.25,
+      "margin": 0.04,
+      "phase_tolerance": 2,
+      "anticipation": 0.05,
+      "max_acceleration": 1600,
+      "max_jerk": 24000
+    },
+    "valid": true,
+    "pose_readability": true,
+    "cost": 11.173713777777781,
+    "summary": {
+      "completed": {
+        "median": 1.0,
+        "p95": 1,
+        "max": 1
+      },
+      "completion_seconds": {
+        "median": 1.0499999999999965,
+        "p95": 1.3999999999999964,
+        "max": 1.649999999999996
+      },
+      "peak_acceleration": {
+        "median": 710.3917037037047,
+        "p95": 3197.7457179675775,
+        "max": 3197.7457179675775
+      },
+      "peak_jerk": {
+        "median": 8724.80000000127,
+        "p95": 83737.13777777787,
+        "max": 174797.33933392298
+      },
+      "velocity_discontinuity": {
+        "median": 5.919930864197539,
+        "p95": 26.647880983063146,
+        "max": 26.647880983063146
+      },
+      "boundary_penetration": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "emergency_clamps": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "facing_velocity_inconsistency": {
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "unintended_reversals": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "animation_restarts": {
+        "median": 2.0,
+        "p95": 2,
+        "max": 2
+      },
+      "ground_anchor_displacement": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "frame_time_max": {
+        "median": 0.025,
+        "p95": 0.07,
+        "max": 0.07
+      },
+      "frame_time_min": {
+        "median": 0.011805555555555555,
+        "p95": 0.03333333333333333,
+        "max": 0.03333333333333333
+      },
+      "foot_sliding": "Not quantitatively calibrated; visual/approximate only",
+      "successful_runs": 120,
+      "valid_runs": 120
+    }
+  },
+  {
+    "parameters": {
+      "brake": 0.25,
+      "turn": 0.42,
+      "departure": 0.25,
+      "margin": 0.08,
+      "phase_tolerance": 2,
+      "anticipation": 0.05,
+      "max_acceleration": 1600,
+      "max_jerk": 24000
+    },
+    "valid": true,
+    "pose_readability": true,
+    "cost": 11.173713777777781,
+    "summary": {
+      "completed": {
+        "median": 1.0,
+        "p95": 1,
+        "max": 1
+      },
+      "completion_seconds": {
+        "median": 1.0499999999999965,
+        "p95": 1.3999999999999964,
+        "max": 1.6583333333333294
+      },
+      "peak_acceleration": {
+        "median": 710.3917037037047,
+        "p95": 3197.7457179675775,
+        "max": 3197.7457179675775
+      },
+      "peak_jerk": {
+        "median": 8724.80000000127,
+        "p95": 83737.13777777787,
+        "max": 174797.33933392298
+      },
+      "velocity_discontinuity": {
+        "median": 5.919930864197539,
+        "p95": 26.647880983063146,
+        "max": 26.647880983063146
+      },
+      "boundary_penetration": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "emergency_clamps": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "facing_velocity_inconsistency": {
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "unintended_reversals": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "animation_restarts": {
+        "median": 2.0,
+        "p95": 2,
+        "max": 2
+      },
+      "ground_anchor_displacement": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "frame_time_max": {
+        "median": 0.025,
+        "p95": 0.07,
+        "max": 0.07
+      },
+      "frame_time_min": {
+        "median": 0.011805555555555555,
+        "p95": 0.03333333333333333,
+        "max": 0.03333333333333333
+      },
+      "foot_sliding": "Not quantitatively calibrated; visual/approximate only",
+      "successful_runs": 120,
+      "valid_runs": 120
+    }
+  },
+  {
+    "parameters": {
+      "brake": 0.25,
+      "turn": 0.42,
+      "departure": 0.25,
+      "margin": 0.12,
+      "phase_tolerance": 2,
+      "anticipation": 0.05,
+      "max_acceleration": 1600,
+      "max_jerk": 24000
+    },
+    "valid": true,
+    "pose_readability": true,
+    "cost": 11.173713777777781,
+    "summary": {
+      "completed": {
+        "median": 1.0,
+        "p95": 1,
+        "max": 1
+      },
+      "completion_seconds": {
+        "median": 1.0499999999999965,
+        "p95": 1.3999999999999964,
+        "max": 1.5333333333333292
+      },
+      "peak_acceleration": {
+        "median": 710.3917037037047,
+        "p95": 3197.7457179675775,
+        "max": 3197.7457179675775
+      },
+      "peak_jerk": {
+        "median": 8724.80000000127,
+        "p95": 83737.13777777787,
+        "max": 174797.33933392298
+      },
+      "velocity_discontinuity": {
+        "median": 5.919930864197539,
+        "p95": 26.647880983063146,
+        "max": 26.647880983063146
+      },
+      "boundary_penetration": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "emergency_clamps": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "facing_velocity_inconsistency": {
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "unintended_reversals": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "animation_restarts": {
+        "median": 2.0,
+        "p95": 2,
+        "max": 2
+      },
+      "ground_anchor_displacement": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "frame_time_max": {
+        "median": 0.025,
+        "p95": 0.07,
+        "max": 0.07
+      },
+      "frame_time_min": {
+        "median": 0.011805555555555555,
+        "p95": 0.03333333333333333,
+        "max": 0.03333333333333333
+      },
+      "foot_sliding": "Not quantitatively calibrated; visual/approximate only",
+      "successful_runs": 120,
+      "valid_runs": 120
+    }
+  },
+  {
+    "parameters": {
+      "brake": 0.4,
+      "turn": 0.18,
+      "departure": 0.4,
+      "margin": 0.04,
+      "phase_tolerance": 2,
+      "anticipation": 0.05,
+      "max_acceleration": 1600,
+      "max_jerk": 24000
+    },
+    "valid": true,
+    "pose_readability": false,
+    "cost": 7.3165844387478165,
+    "summary": {
+      "completed": {
+        "median": 1.0,
+        "p95": 1,
+        "max": 1
+      },
+      "completion_seconds": {
+        "median": 1.091666666666663,
+        "p95": 1.4833333333333294,
+        "max": 1.8166666666666624
+      },
+      "peak_acceleration": {
+        "median": 444.79736045554887,
+        "p95": 2060.1140905309603,
+        "max": 2060.1140905309603
+      },
+      "peak_jerk": {
+        "median": 3422.953287760811,
+        "p95": 43499.177720811575,
+        "max": 116093.85327667603
+      },
+      "velocity_discontinuity": {
+        "median": 3.7066446704629072,
+        "p95": 17.167617421091336,
+        "max": 17.167617421091336
+      },
+      "boundary_penetration": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "emergency_clamps": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "facing_velocity_inconsistency": {
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "unintended_reversals": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "animation_restarts": {
+        "median": 2.0,
+        "p95": 2,
+        "max": 2
+      },
+      "ground_anchor_displacement": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "frame_time_max": {
+        "median": 0.025,
+        "p95": 0.07,
+        "max": 0.07
+      },
+      "frame_time_min": {
+        "median": 0.011805555555555555,
+        "p95": 0.03333333333333333,
+        "max": 0.03333333333333333
+      },
+      "foot_sliding": "Not quantitatively calibrated; visual/approximate only",
+      "successful_runs": 120,
+      "valid_runs": 120
+    }
+  },
+  {
+    "parameters": {
+      "brake": 0.4,
+      "turn": 0.18,
+      "departure": 0.4,
+      "margin": 0.08,
+      "phase_tolerance": 2,
+      "anticipation": 0.05,
+      "max_acceleration": 1600,
+      "max_jerk": 24000
+    },
+    "valid": true,
+    "pose_readability": false,
+    "cost": 7.3165844387478165,
+    "summary": {
+      "completed": {
+        "median": 1.0,
+        "p95": 1,
+        "max": 1
+      },
+      "completion_seconds": {
+        "median": 1.091666666666663,
+        "p95": 1.4833333333333294,
+        "max": 1.8249999999999957
+      },
+      "peak_acceleration": {
+        "median": 444.79736045554887,
+        "p95": 2060.1140905309603,
+        "max": 2060.1140905309603
+      },
+      "peak_jerk": {
+        "median": 3422.953287760811,
+        "p95": 43499.177720811575,
+        "max": 97427.1974590099
+      },
+      "velocity_discontinuity": {
+        "median": 3.7066446704629072,
+        "p95": 17.167617421091336,
+        "max": 17.167617421091336
+      },
+      "boundary_penetration": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "emergency_clamps": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "facing_velocity_inconsistency": {
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "unintended_reversals": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "animation_restarts": {
+        "median": 2.0,
+        "p95": 2,
+        "max": 2
+      },
+      "ground_anchor_displacement": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "frame_time_max": {
+        "median": 0.025,
+        "p95": 0.07,
+        "max": 0.07
+      },
+      "frame_time_min": {
+        "median": 0.011805555555555555,
+        "p95": 0.03333333333333333,
+        "max": 0.03333333333333333
+      },
+      "foot_sliding": "Not quantitatively calibrated; visual/approximate only",
+      "successful_runs": 120,
+      "valid_runs": 120
+    }
+  },
+  {
+    "parameters": {
+      "brake": 0.4,
+      "turn": 0.18,
+      "departure": 0.4,
+      "margin": 0.12,
+      "phase_tolerance": 2,
+      "anticipation": 0.05,
+      "max_acceleration": 1600,
+      "max_jerk": 24000
+    },
+    "valid": true,
+    "pose_readability": false,
+    "cost": 7.3165844387478165,
+    "summary": {
+      "completed": {
+        "median": 1.0,
+        "p95": 1,
+        "max": 1
+      },
+      "completion_seconds": {
+        "median": 1.091666666666663,
+        "p95": 1.4833333333333294,
+        "max": 1.824999999999996
+      },
+      "peak_acceleration": {
+        "median": 444.79736045554887,
+        "p95": 2060.1140905309603,
+        "max": 2060.1140905309603
+      },
+      "peak_jerk": {
+        "median": 3422.953287760811,
+        "p95": 43499.177720811575,
+        "max": 78423.0710844317
+      },
+      "velocity_discontinuity": {
+        "median": 3.7066446704629072,
+        "p95": 17.167617421091336,
+        "max": 17.167617421091336
+      },
+      "boundary_penetration": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "emergency_clamps": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "facing_velocity_inconsistency": {
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "unintended_reversals": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "animation_restarts": {
+        "median": 2.0,
+        "p95": 2,
+        "max": 2
+      },
+      "ground_anchor_displacement": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "frame_time_max": {
+        "median": 0.025,
+        "p95": 0.07,
+        "max": 0.07
+      },
+      "frame_time_min": {
+        "median": 0.011805555555555555,
+        "p95": 0.03333333333333333,
+        "max": 0.03333333333333333
+      },
+      "foot_sliding": "Not quantitatively calibrated; visual/approximate only",
+      "successful_runs": 120,
+      "valid_runs": 120
+    }
+  },
+  {
+    "parameters": {
+      "brake": 0.4,
+      "turn": 0.3,
+      "departure": 0.4,
+      "margin": 0.04,
+      "phase_tolerance": 2,
+      "anticipation": 0.05,
+      "max_acceleration": 1600,
+      "max_jerk": 24000
+    },
+    "valid": true,
+    "pose_readability": true,
+    "cost": 7.549917772081149,
+    "summary": {
+      "completed": {
+        "median": 1.0,
+        "p95": 1,
+        "max": 1
+      },
+      "completion_seconds": {
+        "median": 1.2083333333333293,
+        "p95": 1.5999999999999956,
+        "max": 1.9333333333333287
+      },
+      "peak_acceleration": {
+        "median": 444.79736045554887,
+        "p95": 2060.1140905309603,
+        "max": 2060.1140905309603
+      },
+      "peak_jerk": {
+        "median": 3422.953287760811,
+        "p95": 43499.177720811575,
+        "max": 116093.85327667603
+      },
+      "velocity_discontinuity": {
+        "median": 3.7066446704629072,
+        "p95": 17.167617421091336,
+        "max": 17.167617421091336
+      },
+      "boundary_penetration": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "emergency_clamps": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "facing_velocity_inconsistency": {
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "unintended_reversals": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "animation_restarts": {
+        "median": 2.0,
+        "p95": 2,
+        "max": 2
+      },
+      "ground_anchor_displacement": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "frame_time_max": {
+        "median": 0.025,
+        "p95": 0.07,
+        "max": 0.07
+      },
+      "frame_time_min": {
+        "median": 0.011805555555555555,
+        "p95": 0.03333333333333333,
+        "max": 0.03333333333333333
+      },
+      "foot_sliding": "Not quantitatively calibrated; visual/approximate only",
+      "successful_runs": 120,
+      "valid_runs": 120
+    }
+  },
+  {
+    "parameters": {
+      "brake": 0.4,
+      "turn": 0.3,
+      "departure": 0.4,
+      "margin": 0.08,
+      "phase_tolerance": 2,
+      "anticipation": 0.05,
+      "max_acceleration": 1600,
+      "max_jerk": 24000
+    },
+    "valid": true,
+    "pose_readability": true,
+    "cost": 7.549917772081149,
+    "summary": {
+      "completed": {
+        "median": 1.0,
+        "p95": 1,
+        "max": 1
+      },
+      "completion_seconds": {
+        "median": 1.2083333333333293,
+        "p95": 1.5999999999999956,
+        "max": 1.941666666666662
+      },
+      "peak_acceleration": {
+        "median": 444.79736045554887,
+        "p95": 2060.1140905309603,
+        "max": 2060.1140905309603
+      },
+      "peak_jerk": {
+        "median": 3422.953287760811,
+        "p95": 43499.177720811575,
+        "max": 97427.1974590099
+      },
+      "velocity_discontinuity": {
+        "median": 3.7066446704629072,
+        "p95": 17.167617421091336,
+        "max": 17.167617421091336
+      },
+      "boundary_penetration": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "emergency_clamps": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "facing_velocity_inconsistency": {
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "unintended_reversals": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "animation_restarts": {
+        "median": 2.0,
+        "p95": 2,
+        "max": 2
+      },
+      "ground_anchor_displacement": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "frame_time_max": {
+        "median": 0.025,
+        "p95": 0.07,
+        "max": 0.07
+      },
+      "frame_time_min": {
+        "median": 0.011805555555555555,
+        "p95": 0.03333333333333333,
+        "max": 0.03333333333333333
+      },
+      "foot_sliding": "Not quantitatively calibrated; visual/approximate only",
+      "successful_runs": 120,
+      "valid_runs": 120
+    }
+  },
+  {
+    "parameters": {
+      "brake": 0.4,
+      "turn": 0.3,
+      "departure": 0.4,
+      "margin": 0.12,
+      "phase_tolerance": 2,
+      "anticipation": 0.05,
+      "max_acceleration": 1600,
+      "max_jerk": 24000
+    },
+    "valid": true,
+    "pose_readability": true,
+    "cost": 7.549917772081149,
+    "summary": {
+      "completed": {
+        "median": 1.0,
+        "p95": 1,
+        "max": 1
+      },
+      "completion_seconds": {
+        "median": 1.2083333333333293,
+        "p95": 1.5999999999999956,
+        "max": 1.9416666666666622
+      },
+      "peak_acceleration": {
+        "median": 444.79736045554887,
+        "p95": 2060.1140905309603,
+        "max": 2060.1140905309603
+      },
+      "peak_jerk": {
+        "median": 3422.953287760811,
+        "p95": 43499.177720811575,
+        "max": 78423.0710844317
+      },
+      "velocity_discontinuity": {
+        "median": 3.7066446704629072,
+        "p95": 17.167617421091336,
+        "max": 17.167617421091336
+      },
+      "boundary_penetration": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "emergency_clamps": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "facing_velocity_inconsistency": {
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "unintended_reversals": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "animation_restarts": {
+        "median": 2.0,
+        "p95": 2,
+        "max": 2
+      },
+      "ground_anchor_displacement": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "frame_time_max": {
+        "median": 0.025,
+        "p95": 0.07,
+        "max": 0.07
+      },
+      "frame_time_min": {
+        "median": 0.011805555555555555,
+        "p95": 0.03333333333333333,
+        "max": 0.03333333333333333
+      },
+      "foot_sliding": "Not quantitatively calibrated; visual/approximate only",
+      "successful_runs": 120,
+      "valid_runs": 120
+    }
+  },
+  {
+    "parameters": {
+      "brake": 0.4,
+      "turn": 0.42,
+      "departure": 0.4,
+      "margin": 0.04,
+      "phase_tolerance": 2,
+      "anticipation": 0.05,
+      "max_acceleration": 1600,
+      "max_jerk": 24000
+    },
+    "valid": true,
+    "pose_readability": true,
+    "cost": 7.799917772081148,
+    "summary": {
+      "completed": {
+        "median": 1.0,
+        "p95": 1,
+        "max": 1
+      },
+      "completion_seconds": {
+        "median": 1.3333333333333288,
+        "p95": 1.7249999999999954,
+        "max": 2.0583333333333287
+      },
+      "peak_acceleration": {
+        "median": 444.79736045554887,
+        "p95": 2060.1140905309603,
+        "max": 2060.1140905309603
+      },
+      "peak_jerk": {
+        "median": 3422.953287760811,
+        "p95": 43499.177720811575,
+        "max": 116093.85327667603
+      },
+      "velocity_discontinuity": {
+        "median": 3.7066446704629072,
+        "p95": 17.167617421091336,
+        "max": 17.167617421091336
+      },
+      "boundary_penetration": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "emergency_clamps": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "facing_velocity_inconsistency": {
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "unintended_reversals": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "animation_restarts": {
+        "median": 2.0,
+        "p95": 2,
+        "max": 2
+      },
+      "ground_anchor_displacement": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "frame_time_max": {
+        "median": 0.025,
+        "p95": 0.07,
+        "max": 0.07
+      },
+      "frame_time_min": {
+        "median": 0.011805555555555555,
+        "p95": 0.03333333333333333,
+        "max": 0.03333333333333333
+      },
+      "foot_sliding": "Not quantitatively calibrated; visual/approximate only",
+      "successful_runs": 120,
+      "valid_runs": 120
+    }
+  },
+  {
+    "parameters": {
+      "brake": 0.4,
+      "turn": 0.42,
+      "departure": 0.4,
+      "margin": 0.08,
+      "phase_tolerance": 2,
+      "anticipation": 0.05,
+      "max_acceleration": 1600,
+      "max_jerk": 24000
+    },
+    "valid": true,
+    "pose_readability": true,
+    "cost": 7.799917772081148,
+    "summary": {
+      "completed": {
+        "median": 1.0,
+        "p95": 1,
+        "max": 1
+      },
+      "completion_seconds": {
+        "median": 1.3333333333333288,
+        "p95": 1.7249999999999954,
+        "max": 2.066666666666662
+      },
+      "peak_acceleration": {
+        "median": 444.79736045554887,
+        "p95": 2060.1140905309603,
+        "max": 2060.1140905309603
+      },
+      "peak_jerk": {
+        "median": 3422.953287760811,
+        "p95": 43499.177720811575,
+        "max": 97427.1974590099
+      },
+      "velocity_discontinuity": {
+        "median": 3.7066446704629072,
+        "p95": 17.167617421091336,
+        "max": 17.167617421091336
+      },
+      "boundary_penetration": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "emergency_clamps": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "facing_velocity_inconsistency": {
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "unintended_reversals": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "animation_restarts": {
+        "median": 2.0,
+        "p95": 2,
+        "max": 2
+      },
+      "ground_anchor_displacement": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "frame_time_max": {
+        "median": 0.025,
+        "p95": 0.07,
+        "max": 0.07
+      },
+      "frame_time_min": {
+        "median": 0.011805555555555555,
+        "p95": 0.03333333333333333,
+        "max": 0.03333333333333333
+      },
+      "foot_sliding": "Not quantitatively calibrated; visual/approximate only",
+      "successful_runs": 120,
+      "valid_runs": 120
+    }
+  },
+  {
+    "parameters": {
+      "brake": 0.4,
+      "turn": 0.42,
+      "departure": 0.4,
+      "margin": 0.12,
+      "phase_tolerance": 2,
+      "anticipation": 0.05,
+      "max_acceleration": 1600,
+      "max_jerk": 24000
+    },
+    "valid": true,
+    "pose_readability": true,
+    "cost": 7.799917772081148,
+    "summary": {
+      "completed": {
+        "median": 1.0,
+        "p95": 1,
+        "max": 1
+      },
+      "completion_seconds": {
+        "median": 1.3333333333333288,
+        "p95": 1.7249999999999954,
+        "max": 2.066666666666662
+      },
+      "peak_acceleration": {
+        "median": 444.79736045554887,
+        "p95": 2060.1140905309603,
+        "max": 2060.1140905309603
+      },
+      "peak_jerk": {
+        "median": 3422.953287760811,
+        "p95": 43499.177720811575,
+        "max": 78423.0710844317
+      },
+      "velocity_discontinuity": {
+        "median": 3.7066446704629072,
+        "p95": 17.167617421091336,
+        "max": 17.167617421091336
+      },
+      "boundary_penetration": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "emergency_clamps": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "facing_velocity_inconsistency": {
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "unintended_reversals": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "animation_restarts": {
+        "median": 2.0,
+        "p95": 2,
+        "max": 2
+      },
+      "ground_anchor_displacement": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "frame_time_max": {
+        "median": 0.025,
+        "p95": 0.07,
+        "max": 0.07
+      },
+      "frame_time_min": {
+        "median": 0.011805555555555555,
+        "p95": 0.03333333333333333,
+        "max": 0.03333333333333333
+      },
+      "foot_sliding": "Not quantitatively calibrated; visual/approximate only",
+      "successful_runs": 120,
+      "valid_runs": 120
+    }
+  },
+  {
+    "parameters": {
+      "brake": 0.55,
+      "turn": 0.18,
+      "departure": 0.55,
+      "margin": 0.04,
+      "phase_tolerance": 2,
+      "anticipation": 0.05,
+      "max_acceleration": 1600,
+      "max_jerk": 24000
+    },
+    "valid": true,
+    "pose_readability": false,
+    "cost": 5.902597555363762,
+    "summary": {
+      "completed": {
+        "median": 1.0,
+        "p95": 1,
+        "max": 1
+      },
+      "completion_seconds": {
+        "median": 1.391666666666662,
+        "p95": 1.8583333333333283,
+        "max": 1.9249999999999956
+      },
+      "peak_acceleration": {
+        "median": 323.665427353703,
+        "p95": 1499.081979322417,
+        "max": 8464.404481251973
+      },
+      "peak_jerk": {
+        "median": 1811.9001641307534,
+        "p95": 21859.308886971052,
+        "max": 1015728.5377502368
+      },
+      "velocity_discontinuity": {
+        "median": 2.697211894614192,
+        "p95": 12.492349827686809,
+        "max": 70.53670401043311
+      },
+      "boundary_penetration": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0.14872311754800194
+      },
+      "emergency_clamps": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 1
+      },
+      "facing_velocity_inconsistency": {
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "unintended_reversals": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "animation_restarts": {
+        "median": 2.0,
+        "p95": 2,
+        "max": 2
+      },
+      "ground_anchor_displacement": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "frame_time_max": {
+        "median": 0.025,
+        "p95": 0.07,
+        "max": 0.07
+      },
+      "frame_time_min": {
+        "median": 0.011805555555555555,
+        "p95": 0.03333333333333333,
+        "max": 0.03333333333333333
+      },
+      "foot_sliding": "Not quantitatively calibrated; visual/approximate only",
+      "successful_runs": 120,
+      "valid_runs": 120
+    }
+  },
+  {
+    "parameters": {
+      "brake": 0.55,
+      "turn": 0.18,
+      "departure": 0.55,
+      "margin": 0.08,
+      "phase_tolerance": 2,
+      "anticipation": 0.05,
+      "max_acceleration": 1600,
+      "max_jerk": 24000
+    },
+    "valid": true,
+    "pose_readability": false,
+    "cost": 5.902597555363762,
+    "summary": {
+      "completed": {
+        "median": 1.0,
+        "p95": 1,
+        "max": 1
+      },
+      "completion_seconds": {
+        "median": 1.391666666666662,
+        "p95": 1.8583333333333283,
+        "max": 1.9249999999999956
+      },
+      "peak_acceleration": {
+        "median": 323.665427353703,
+        "p95": 1499.081979322417,
+        "max": 8464.404481251973
+      },
+      "peak_jerk": {
+        "median": 1811.9001641307534,
+        "p95": 21859.308886971052,
+        "max": 1015728.5377502368
+      },
+      "velocity_discontinuity": {
+        "median": 2.697211894614192,
+        "p95": 12.492349827686809,
+        "max": 70.53670401043311
+      },
+      "boundary_penetration": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0.14872311754800194
+      },
+      "emergency_clamps": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 1
+      },
+      "facing_velocity_inconsistency": {
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "unintended_reversals": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "animation_restarts": {
+        "median": 2.0,
+        "p95": 2,
+        "max": 2
+      },
+      "ground_anchor_displacement": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "frame_time_max": {
+        "median": 0.025,
+        "p95": 0.07,
+        "max": 0.07
+      },
+      "frame_time_min": {
+        "median": 0.011805555555555555,
+        "p95": 0.03333333333333333,
+        "max": 0.03333333333333333
+      },
+      "foot_sliding": "Not quantitatively calibrated; visual/approximate only",
+      "successful_runs": 120,
+      "valid_runs": 120
+    }
+  },
+  {
+    "parameters": {
+      "brake": 0.55,
+      "turn": 0.18,
+      "departure": 0.55,
+      "margin": 0.12,
+      "phase_tolerance": 2,
+      "anticipation": 0.05,
+      "max_acceleration": 1600,
+      "max_jerk": 24000
+    },
+    "valid": true,
+    "pose_readability": false,
+    "cost": 5.902597555363762,
+    "summary": {
+      "completed": {
+        "median": 1.0,
+        "p95": 1,
+        "max": 1
+      },
+      "completion_seconds": {
+        "median": 1.391666666666662,
+        "p95": 1.8583333333333283,
+        "max": 1.9249999999999956
+      },
+      "peak_acceleration": {
+        "median": 323.665427353703,
+        "p95": 1499.081979322417,
+        "max": 8464.404481251973
+      },
+      "peak_jerk": {
+        "median": 1811.9001641307534,
+        "p95": 21859.308886971052,
+        "max": 1015728.5377502368
+      },
+      "velocity_discontinuity": {
+        "median": 2.697211894614192,
+        "p95": 12.492349827686809,
+        "max": 70.53670401043311
+      },
+      "boundary_penetration": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0.14872311754800194
+      },
+      "emergency_clamps": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 1
+      },
+      "facing_velocity_inconsistency": {
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "unintended_reversals": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "animation_restarts": {
+        "median": 2.0,
+        "p95": 2,
+        "max": 2
+      },
+      "ground_anchor_displacement": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "frame_time_max": {
+        "median": 0.025,
+        "p95": 0.07,
+        "max": 0.07
+      },
+      "frame_time_min": {
+        "median": 0.011805555555555555,
+        "p95": 0.03333333333333333,
+        "max": 0.03333333333333333
+      },
+      "foot_sliding": "Not quantitatively calibrated; visual/approximate only",
+      "successful_runs": 120,
+      "valid_runs": 120
+    }
+  },
+  {
+    "parameters": {
+      "brake": 0.55,
+      "turn": 0.3,
+      "departure": 0.55,
+      "margin": 0.04,
+      "phase_tolerance": 2,
+      "anticipation": 0.05,
+      "max_acceleration": 1600,
+      "max_jerk": 24000
+    },
+    "valid": true,
+    "pose_readability": true,
+    "cost": 6.135930888697095,
+    "summary": {
+      "completed": {
+        "median": 1.0,
+        "p95": 1,
+        "max": 1
+      },
+      "completion_seconds": {
+        "median": 1.5083333333333282,
+        "p95": 1.9749999999999945,
+        "max": 2.041666666666662
+      },
+      "peak_acceleration": {
+        "median": 323.665427353703,
+        "p95": 1499.081979322417,
+        "max": 8464.404481251973
+      },
+      "peak_jerk": {
+        "median": 1811.9001641307534,
+        "p95": 21859.308886971052,
+        "max": 1015728.5377502368
+      },
+      "velocity_discontinuity": {
+        "median": 2.697211894614192,
+        "p95": 12.492349827686809,
+        "max": 70.53670401043311
+      },
+      "boundary_penetration": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0.14872311754800194
+      },
+      "emergency_clamps": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 1
+      },
+      "facing_velocity_inconsistency": {
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "unintended_reversals": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "animation_restarts": {
+        "median": 2.0,
+        "p95": 2,
+        "max": 2
+      },
+      "ground_anchor_displacement": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "frame_time_max": {
+        "median": 0.025,
+        "p95": 0.07,
+        "max": 0.07
+      },
+      "frame_time_min": {
+        "median": 0.011805555555555555,
+        "p95": 0.03333333333333333,
+        "max": 0.03333333333333333
+      },
+      "foot_sliding": "Not quantitatively calibrated; visual/approximate only",
+      "successful_runs": 120,
+      "valid_runs": 120
+    }
+  },
+  {
+    "parameters": {
+      "brake": 0.55,
+      "turn": 0.3,
+      "departure": 0.55,
+      "margin": 0.08,
+      "phase_tolerance": 2,
+      "anticipation": 0.05,
+      "max_acceleration": 1600,
+      "max_jerk": 24000
+    },
+    "valid": true,
+    "pose_readability": true,
+    "cost": 6.135930888697095,
+    "summary": {
+      "completed": {
+        "median": 1.0,
+        "p95": 1,
+        "max": 1
+      },
+      "completion_seconds": {
+        "median": 1.5083333333333282,
+        "p95": 1.9749999999999945,
+        "max": 2.041666666666662
+      },
+      "peak_acceleration": {
+        "median": 323.665427353703,
+        "p95": 1499.081979322417,
+        "max": 8464.404481251973
+      },
+      "peak_jerk": {
+        "median": 1811.9001641307534,
+        "p95": 21859.308886971052,
+        "max": 1015728.5377502368
+      },
+      "velocity_discontinuity": {
+        "median": 2.697211894614192,
+        "p95": 12.492349827686809,
+        "max": 70.53670401043311
+      },
+      "boundary_penetration": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0.14872311754800194
+      },
+      "emergency_clamps": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 1
+      },
+      "facing_velocity_inconsistency": {
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "unintended_reversals": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "animation_restarts": {
+        "median": 2.0,
+        "p95": 2,
+        "max": 2
+      },
+      "ground_anchor_displacement": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "frame_time_max": {
+        "median": 0.025,
+        "p95": 0.07,
+        "max": 0.07
+      },
+      "frame_time_min": {
+        "median": 0.011805555555555555,
+        "p95": 0.03333333333333333,
+        "max": 0.03333333333333333
+      },
+      "foot_sliding": "Not quantitatively calibrated; visual/approximate only",
+      "successful_runs": 120,
+      "valid_runs": 120
+    }
+  },
+  {
+    "parameters": {
+      "brake": 0.55,
+      "turn": 0.3,
+      "departure": 0.55,
+      "margin": 0.12,
+      "phase_tolerance": 2,
+      "anticipation": 0.05,
+      "max_acceleration": 1600,
+      "max_jerk": 24000
+    },
+    "valid": true,
+    "pose_readability": true,
+    "cost": 6.135930888697095,
+    "summary": {
+      "completed": {
+        "median": 1.0,
+        "p95": 1,
+        "max": 1
+      },
+      "completion_seconds": {
+        "median": 1.5083333333333282,
+        "p95": 1.9749999999999945,
+        "max": 2.041666666666662
+      },
+      "peak_acceleration": {
+        "median": 323.665427353703,
+        "p95": 1499.081979322417,
+        "max": 8464.404481251973
+      },
+      "peak_jerk": {
+        "median": 1811.9001641307534,
+        "p95": 21859.308886971052,
+        "max": 1015728.5377502368
+      },
+      "velocity_discontinuity": {
+        "median": 2.697211894614192,
+        "p95": 12.492349827686809,
+        "max": 70.53670401043311
+      },
+      "boundary_penetration": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0.14872311754800194
+      },
+      "emergency_clamps": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 1
+      },
+      "facing_velocity_inconsistency": {
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "unintended_reversals": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "animation_restarts": {
+        "median": 2.0,
+        "p95": 2,
+        "max": 2
+      },
+      "ground_anchor_displacement": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "frame_time_max": {
+        "median": 0.025,
+        "p95": 0.07,
+        "max": 0.07
+      },
+      "frame_time_min": {
+        "median": 0.011805555555555555,
+        "p95": 0.03333333333333333,
+        "max": 0.03333333333333333
+      },
+      "foot_sliding": "Not quantitatively calibrated; visual/approximate only",
+      "successful_runs": 120,
+      "valid_runs": 120
+    }
+  },
+  {
+    "parameters": {
+      "brake": 0.55,
+      "turn": 0.42,
+      "departure": 0.55,
+      "margin": 0.04,
+      "phase_tolerance": 2,
+      "anticipation": 0.05,
+      "max_acceleration": 1600,
+      "max_jerk": 24000
+    },
+    "valid": true,
+    "pose_readability": true,
+    "cost": 6.385930888697093,
+    "summary": {
+      "completed": {
+        "median": 1.0,
+        "p95": 1,
+        "max": 1
+      },
+      "completion_seconds": {
+        "median": 1.6333333333333278,
+        "p95": 2.099999999999994,
+        "max": 2.1666666666666616
+      },
+      "peak_acceleration": {
+        "median": 323.665427353703,
+        "p95": 1499.081979322417,
+        "max": 8464.404481251973
+      },
+      "peak_jerk": {
+        "median": 1811.9001641307534,
+        "p95": 21859.308886971052,
+        "max": 1015728.5377502368
+      },
+      "velocity_discontinuity": {
+        "median": 2.697211894614192,
+        "p95": 12.492349827686809,
+        "max": 70.53670401043311
+      },
+      "boundary_penetration": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0.14872311754800194
+      },
+      "emergency_clamps": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 1
+      },
+      "facing_velocity_inconsistency": {
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "unintended_reversals": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "animation_restarts": {
+        "median": 2.0,
+        "p95": 2,
+        "max": 2
+      },
+      "ground_anchor_displacement": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "frame_time_max": {
+        "median": 0.025,
+        "p95": 0.07,
+        "max": 0.07
+      },
+      "frame_time_min": {
+        "median": 0.011805555555555555,
+        "p95": 0.03333333333333333,
+        "max": 0.03333333333333333
+      },
+      "foot_sliding": "Not quantitatively calibrated; visual/approximate only",
+      "successful_runs": 120,
+      "valid_runs": 120
+    }
+  },
+  {
+    "parameters": {
+      "brake": 0.55,
+      "turn": 0.42,
+      "departure": 0.55,
+      "margin": 0.08,
+      "phase_tolerance": 2,
+      "anticipation": 0.05,
+      "max_acceleration": 1600,
+      "max_jerk": 24000
+    },
+    "valid": true,
+    "pose_readability": true,
+    "cost": 6.385930888697093,
+    "summary": {
+      "completed": {
+        "median": 1.0,
+        "p95": 1,
+        "max": 1
+      },
+      "completion_seconds": {
+        "median": 1.6333333333333278,
+        "p95": 2.099999999999994,
+        "max": 2.1666666666666616
+      },
+      "peak_acceleration": {
+        "median": 323.665427353703,
+        "p95": 1499.081979322417,
+        "max": 8464.404481251973
+      },
+      "peak_jerk": {
+        "median": 1811.9001641307534,
+        "p95": 21859.308886971052,
+        "max": 1015728.5377502368
+      },
+      "velocity_discontinuity": {
+        "median": 2.697211894614192,
+        "p95": 12.492349827686809,
+        "max": 70.53670401043311
+      },
+      "boundary_penetration": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0.14872311754800194
+      },
+      "emergency_clamps": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 1
+      },
+      "facing_velocity_inconsistency": {
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "unintended_reversals": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "animation_restarts": {
+        "median": 2.0,
+        "p95": 2,
+        "max": 2
+      },
+      "ground_anchor_displacement": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "frame_time_max": {
+        "median": 0.025,
+        "p95": 0.07,
+        "max": 0.07
+      },
+      "frame_time_min": {
+        "median": 0.011805555555555555,
+        "p95": 0.03333333333333333,
+        "max": 0.03333333333333333
+      },
+      "foot_sliding": "Not quantitatively calibrated; visual/approximate only",
+      "successful_runs": 120,
+      "valid_runs": 120
+    }
+  },
+  {
+    "parameters": {
+      "brake": 0.55,
+      "turn": 0.42,
+      "departure": 0.55,
+      "margin": 0.12,
+      "phase_tolerance": 2,
+      "anticipation": 0.05,
+      "max_acceleration": 1600,
+      "max_jerk": 24000
+    },
+    "valid": true,
+    "pose_readability": true,
+    "cost": 6.385930888697093,
+    "summary": {
+      "completed": {
+        "median": 1.0,
+        "p95": 1,
+        "max": 1
+      },
+      "completion_seconds": {
+        "median": 1.6333333333333278,
+        "p95": 2.099999999999994,
+        "max": 2.1666666666666616
+      },
+      "peak_acceleration": {
+        "median": 323.665427353703,
+        "p95": 1499.081979322417,
+        "max": 8464.404481251973
+      },
+      "peak_jerk": {
+        "median": 1811.9001641307534,
+        "p95": 21859.308886971052,
+        "max": 1015728.5377502368
+      },
+      "velocity_discontinuity": {
+        "median": 2.697211894614192,
+        "p95": 12.492349827686809,
+        "max": 70.53670401043311
+      },
+      "boundary_penetration": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0.14872311754800194
+      },
+      "emergency_clamps": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 1
+      },
+      "facing_velocity_inconsistency": {
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "unintended_reversals": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "animation_restarts": {
+        "median": 2.0,
+        "p95": 2,
+        "max": 2
+      },
+      "ground_anchor_displacement": {
+        "median": 0.0,
+        "p95": 0,
+        "max": 0
+      },
+      "frame_time_max": {
+        "median": 0.025,
+        "p95": 0.07,
+        "max": 0.07
+      },
+      "frame_time_min": {
+        "median": 0.011805555555555555,
+        "p95": 0.03333333333333333,
+        "max": 0.03333333333333333
+      },
+      "foot_sliding": "Not quantitatively calibrated; visual/approximate only",
+      "successful_runs": 120,
+      "valid_runs": 120
+    }
+  }
+]

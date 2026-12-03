@@ -1,6 +1,6 @@
 # Husky Havoc
 
-**Current release: 0.5.0.** See [cognitive desktop guide](COGNITIVE_DESKTOP.md) and [acceptance report](reports/cognitive-desktop-upgrade/README.md). Single click no longer moves the Husky; use the explicit Move aside menu command. Semantic avoidance and an additive short bipedal stunt are available. Real organization is preview-only pending physical transport validation. Use `dist/HuskyHavoc-0.5.0-Windows-x64.zip`; the 0.4.0 notes below describe the retained previous release.
+**Current release: 0.5.1.** See [movement cleanup](CLEANUP_0_5_1.md). Cursor proximity and single clicks no longer relocate the Husky. Unsupported floating, virtual UI platforms and icon parkour are removed. Older notes below are historical.
 
 A native Windows desktop Husky with original pixel-style artwork, autonomous personalities, movement, stunts and a system tray. **Version 0.4.0 adds predictive braking, stationary turns, and smooth departure while preserving persistence, interactions, and desktop awareness. Approved artwork and manifests are unchanged; runtime locomotion timing is improved. See [locomotion guide](LOCOMOTION.md).** See [persistence report](PERSISTENCE_REPORT.md), [interaction guide](INTERACTIONS.md), and [known limitations](KNOWN_LIMITATIONS.md).
 
@@ -8,7 +8,7 @@ A native Windows desktop Husky with original pixel-style artwork, autonomous per
 
 ## Launch the portable application
 
-1. Exit any old Husky instance using its tray menu, then extract `dist/HuskyHavoc-0.4.0-Windows-x64.zip`.
+1. Exit any old Husky instance using its tray menu, then extract `dist/HuskyHavoc-0.5.1-Windows-x64.zip`.
 2. Keep the entire `HuskyHavoc` folder together.
 3. Run `HuskyHavoc.exe`. No Python installation is needed for the portable build.
 4. Right-click its Husky system-tray icon (possibly inside Windows' hidden-icons menu) for **Pause**, **Hide**, **Settings**, **Animation studio**, **Return to taskbar**, or **Exit**.

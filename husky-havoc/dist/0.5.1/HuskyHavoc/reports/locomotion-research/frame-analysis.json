@@ -1,0 +1,622 @@
+{
+  "method": "Existing contact sheets visually inspected; alpha bounds measured without modifying images. Contacts are approximate, not tracked paw landmarks.",
+  "contact_frames": {
+    "walk": [
+      0,
+      3
+    ],
+    "trot": [
+      3,
+      5
+    ],
+    "sprint": [
+      0,
+      5
+    ]
+  },
+  "turn_neutral_frame": 3,
+  "frames": {
+    "idle": [
+      {
+        "frame": 0,
+        "alpha_bounds": [
+          22,
+          12,
+          234,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 1,
+        "alpha_bounds": [
+          25,
+          12,
+          230,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 2,
+        "alpha_bounds": [
+          23,
+          12,
+          233,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 3,
+        "alpha_bounds": [
+          22,
+          13,
+          234,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 4,
+        "alpha_bounds": [
+          23,
+          16,
+          233,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 5,
+        "alpha_bounds": [
+          24,
+          16,
+          232,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      }
+    ],
+    "walk": [
+      {
+        "frame": 0,
+        "alpha_bounds": [
+          21,
+          39,
+          234,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 1,
+        "alpha_bounds": [
+          24,
+          45,
+          231,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 2,
+        "alpha_bounds": [
+          18,
+          42,
+          238,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 3,
+        "alpha_bounds": [
+          22,
+          45,
+          233,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 4,
+        "alpha_bounds": [
+          20,
+          48,
+          236,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 5,
+        "alpha_bounds": [
+          20,
+          53,
+          236,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      }
+    ],
+    "trot": [
+      {
+        "frame": 0,
+        "alpha_bounds": [
+          22,
+          61,
+          234,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 1,
+        "alpha_bounds": [
+          20,
+          66,
+          235,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 2,
+        "alpha_bounds": [
+          18,
+          76,
+          238,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 3,
+        "alpha_bounds": [
+          29,
+          57,
+          227,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 4,
+        "alpha_bounds": [
+          24,
+          58,
+          232,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 5,
+        "alpha_bounds": [
+          26,
+          63,
+          230,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      }
+    ],
+    "sprint": [
+      {
+        "frame": 0,
+        "alpha_bounds": [
+          41,
+          92,
+          215,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 1,
+        "alpha_bounds": [
+          36,
+          90,
+          220,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 2,
+        "alpha_bounds": [
+          18,
+          116,
+          238,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 3,
+        "alpha_bounds": [
+          31,
+          96,
+          224,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 4,
+        "alpha_bounds": [
+          35,
+          93,
+          220,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 5,
+        "alpha_bounds": [
+          36,
+          94,
+          220,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      }
+    ],
+    "turn": [
+      {
+        "frame": 0,
+        "alpha_bounds": [
+          23,
+          19,
+          233,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 1,
+        "alpha_bounds": [
+          30,
+          18,
+          225,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 2,
+        "alpha_bounds": [
+          35,
+          19,
+          220,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 3,
+        "alpha_bounds": [
+          44,
+          19,
+          212,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 4,
+        "alpha_bounds": [
+          39,
+          25,
+          217,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 5,
+        "alpha_bounds": [
+          18,
+          25,
+          238,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      }
+    ],
+    "jump": [
+      {
+        "frame": 0,
+        "alpha_bounds": [
+          19,
+          80,
+          236,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 1,
+        "alpha_bounds": [
+          19,
+          89,
+          237,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 2,
+        "alpha_bounds": [
+          19,
+          55,
+          236,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 3,
+        "alpha_bounds": [
+          19,
+          44,
+          237,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 4,
+        "alpha_bounds": [
+          22,
+          62,
+          233,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 5,
+        "alpha_bounds": [
+          18,
+          59,
+          238,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      }
+    ],
+    "land": [
+      {
+        "frame": 0,
+        "alpha_bounds": [
+          18,
+          56,
+          238,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 1,
+        "alpha_bounds": [
+          21,
+          61,
+          234,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 2,
+        "alpha_bounds": [
+          21,
+          74,
+          235,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 3,
+        "alpha_bounds": [
+          19,
+          83,
+          236,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 4,
+        "alpha_bounds": [
+          22,
+          63,
+          233,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      },
+      {
+        "frame": 5,
+        "alpha_bounds": [
+          25,
+          43,
+          230,
+          232
+        ],
+        "anchor": [
+          128,
+          232
+        ],
+        "contact": "visual approximation only"
+      }
+    ]
+  }
+}

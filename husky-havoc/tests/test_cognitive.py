@@ -173,7 +173,7 @@ class CognitiveRuntimeTests(unittest.TestCase):
         with patch('husky_havoc.cognition.user32.GetForegroundWindow',return_value=0):
             for x,y in [(500,640),(510,680),(470,700),(500,550)]*8:
                 with patch('husky_havoc.cognition.QCursor.pos',return_value=QPoint(x,y)):
-                    c.cognition.observe();self.advance(.1)
+                    c.cognition.observe();c.interactions.sample((x,y),False,False,now=c.clock);self.advance(.1)
                 self.assertEqual(c.pet.y,700);self.assertFalse(c.cognition.hidden)
                 self.assertFalse(c.cognition.owns_position)
     def test_obstruction_hides_without_repositioning(self):

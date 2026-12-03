@@ -11,8 +11,8 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def main():
-    executable = ROOT / "dist" / "0.5.0" / "HuskyHavoc" / "HuskyHavoc.exe"
-    args = [str(executable), "--smoke-seconds", "15", "--diagnostic-instance", "cognitive-package-smoke", "--settings", str(ROOT / "reports" / "cognitive-desktop-upgrade" / "package-settings.json")]
+    executable = ROOT / "dist" / "0.5.1" / "HuskyHavoc" / "HuskyHavoc.exe"
+    args = [str(executable), "--smoke-seconds", "15", "--diagnostic-instance", "cognitive-package-smoke", "--settings", str(ROOT / "reports" / "cleanup-0.5.1" / "package-settings.json")]
     started = time.perf_counter()
     process = subprocess.Popen(args, cwd=executable.parent, creationflags=subprocess.CREATE_NO_WINDOW)
     try:
@@ -49,7 +49,7 @@ def main():
                   "second_instance_exit_code": second.returncode,
                   "second_instance_elapsed_seconds": round(singleton_time, 2),
                   "executable_sha256": hashlib.sha256(executable.read_bytes()).hexdigest()}
-        (ROOT / "reports" / "cognitive-desktop-upgrade" / "packaged-smoke.json").write_text(json.dumps(report, indent=2))
+        (ROOT / "reports" / "cleanup-0.5.1" / "packaged-smoke.json").write_text(json.dumps(report, indent=2))
         print(json.dumps(report, indent=2))
         assert alive and code == 0 and second.returncode == 0 and report["native_overlay_present"]
     finally:

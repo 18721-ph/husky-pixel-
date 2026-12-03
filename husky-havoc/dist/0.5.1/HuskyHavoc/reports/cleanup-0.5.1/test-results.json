@@ -1,0 +1,7 @@
+{
+  "tests": 99,
+  "passed": 99,
+  "seconds": 15.924,
+  "command": ".venv/Scripts/python.exe -m unittest discover -s tests -q",
+  "version": "0.5.1"
+}

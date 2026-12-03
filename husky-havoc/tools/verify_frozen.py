@@ -8,7 +8,7 @@ changed = [name for name, digest in baseline.items()
            if not (ROOT / name).is_file() or hashlib.sha256((ROOT / name).read_bytes()).hexdigest() != digest]
 new_assets = [p.relative_to(ROOT).as_posix() for p in (ROOT / "assets").rglob("*")
               if p.is_file() and p.relative_to(ROOT).as_posix() not in baseline]
-packaged = ROOT / "dist/0.5.0/HuskyHavoc/_internal/assets"
+packaged = ROOT / "dist/0.5.1/HuskyHavoc/_internal/assets"
 package_mismatches = []
 required = ['manifest.json','icon.png']
 manifest = json.loads((ROOT/'assets/manifest.json').read_text())
@@ -24,6 +24,6 @@ if packaged.exists():
 report = {"frozen_files": len(baseline), "changed_or_missing": changed, "new_assets": new_assets,
           "packaged_assets_checked": packaged.exists(), "packaged_mismatches": package_mismatches,
           "missing_packaged_assets": missing_packaged}
-(ROOT / "reports/cognitive-desktop-upgrade/visual-verification.json").write_text(json.dumps(report, indent=2))
+(ROOT / "reports/cleanup-0.5.1/visual-verification.json").write_text(json.dumps(report, indent=2))
 print(json.dumps(report, indent=2))
 raise SystemExit(1 if changed or new_assets or package_mismatches or missing_packaged else 0)

@@ -1,0 +1,54 @@
+[
+  {
+    "requested_scale": "1",
+    "device_pixel_ratio": 1.0,
+    "logical_size": [
+      640,
+      450
+    ],
+    "physical_size": [
+      640,
+      450
+    ],
+    "passed": true
+  },
+  {
+    "requested_scale": "1.25",
+    "device_pixel_ratio": 1.25,
+    "logical_size": [
+      640,
+      450
+    ],
+    "physical_size": [
+      800,
+      563
+    ],
+    "passed": true
+  },
+  {
+    "requested_scale": "1.5",
+    "device_pixel_ratio": 1.5,
+    "logical_size": [
+      640,
+      450
+    ],
+    "physical_size": [
+      960,
+      675
+    ],
+    "passed": true
+  },
+  {
+    "requested_scale": "2",
+    "device_pixel_ratio": 2.0,
+    "logical_size": [
+      640,
+      450
+    ],
+    "physical_size": [
+      1280,
+      900
+    ],
+    "passed": true
+  }
+]

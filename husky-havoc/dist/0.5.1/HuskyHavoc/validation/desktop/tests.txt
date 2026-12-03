@@ -1,0 +1,7 @@
+..........................................C:\Users\user\Desktop\side projects\husky-havoc\husky_havoc\renderer.py:19: DeprecationWarning: Function: 'QImage.mirrored(bool horizontally, bool vertically) const' is marked as deprecated, please check the documentation for more information.
+  pix = QPixmap.fromImage(pix.toImage().mirrored(True, False))
+..............
+----------------------------------------------------------------------
+Ran 56 tests in 11.739s
+
+OK

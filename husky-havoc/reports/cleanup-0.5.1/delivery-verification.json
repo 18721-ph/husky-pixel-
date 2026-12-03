@@ -1,0 +1,17 @@
+{
+  "additive_frames": 24,
+  "source_and_package_hash_mismatches": [],
+  "shell_bridge_packaged_identically": true,
+  "archives": [
+    {
+      "file": "HuskyHavoc-0.5.1-Source.zip",
+      "crc_ok": true,
+      "private_layout_excluded": true
+    },
+    {
+      "file": "HuskyHavoc-0.5.1-Windows-x64.zip",
+      "crc_ok": true,
+      "private_layout_excluded": true
+    }
+  ]
+}

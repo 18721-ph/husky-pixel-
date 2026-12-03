@@ -5,7 +5,7 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "0.5.0"
+VERSION = "0.5.1"
 destination = ROOT / "dist" / VERSION / "HuskyHavoc"
 shutil.copytree(ROOT/'additive-assets',destination/'additive-assets',dirs_exist_ok=True,
                 ignore=shutil.ignore_patterns('candidate-sheet.png','clean-sheet.png'))
@@ -24,6 +24,7 @@ shutil.copytree(ROOT / "reports" / "locomotion-research", destination / "reports
                 ignore=shutil.ignore_patterns("*.log", "*.pid", "*-parent.py"))
 shutil.copytree(ROOT / "reports" / "cognitive-desktop-upgrade", destination / "reports" / "cognitive-desktop-upgrade", dirs_exist_ok=True,
                 ignore=shutil.ignore_patterns("*.log", "*.pid", "*-parent.py", "private-layout-*.json", "layouts"))
+shutil.copytree(ROOT / "reports" / "cleanup-0.5.1", destination / "reports" / "cleanup-0.5.1", dirs_exist_ok=True, ignore=shutil.ignore_patterns("*.log", "*.pid", "*-parent.py", "layouts"))
 shutil.make_archive(str(ROOT / "dist" / f"HuskyHavoc-{VERSION}-Windows-x64"), "zip", ROOT / "dist" / VERSION, "HuskyHavoc")
 with zipfile.ZipFile(ROOT / "dist" / f"HuskyHavoc-{VERSION}-Source.zip", "w", zipfile.ZIP_DEFLATED) as archive:
     for path in ROOT.rglob("*"):

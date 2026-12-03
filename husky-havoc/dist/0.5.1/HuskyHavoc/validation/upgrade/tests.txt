@@ -1,0 +1,41 @@
+test_animation_clock_is_render_rate_independent (test_core.AnimationTests.test_animation_clock_is_render_rate_independent) ... ok
+test_loops_and_distinct_frame_content (test_core.AnimationTests.test_loops_and_distinct_frame_content) ... ok
+test_takeoff_event_and_noninterruptible_stunt (test_core.AnimationTests.test_takeoff_event_and_noninterruptible_stunt) ... ok
+test_airborne_has_no_random_actions (test_core.SimulationTests.test_airborne_has_no_random_actions) ... ok
+test_behaviour_cooldowns_and_history (test_core.SimulationTests.test_behaviour_cooldowns_and_history) ... ok
+test_every_personality_parameter_changes_probabilities (test_core.SimulationTests.test_every_personality_parameter_changes_probabilities) ... ok
+test_jump_lands_once (test_core.SimulationTests.test_jump_lands_once) ... ok
+test_long_random_simulation_remains_visible (test_core.SimulationTests.test_long_random_simulation_remains_visible) ... ok
+test_settings_atomic_roundtrip_and_corruption (test_core.SimulationTests.test_settings_atomic_roundtrip_and_corruption) ... ok
+test_wall_climb_and_drop (test_core.SimulationTests.test_wall_climb_and_drop) ... ok
+test_climb_hang_fall_recovery (test_integration.RuntimeTests.test_climb_hang_fall_recovery) ... ok
+test_fullscreen_and_pause_do_not_advance (test_integration.RuntimeTests.test_fullscreen_and_pause_do_not_advance) ... ok
+test_jump_backflip_and_drag_recover (test_integration.RuntimeTests.test_jump_backflip_and_drag_recover) ... ok
+test_drag_disabled_keeps_hold_off (test_interactions.GestureTests.test_drag_disabled_keeps_hold_off) ... ok
+test_fast_swipe_is_not_pet_and_hover_strokes_are (test_interactions.GestureTests.test_fast_swipe_is_not_pet_and_hover_strokes_are) ... ok
+test_ghost_and_wrong_body_region_do_not_pet (test_interactions.GestureTests.test_ghost_and_wrong_body_region_do_not_pet) ... ok
+test_hold_release_never_clicks (test_interactions.GestureTests.test_hold_release_never_clicks) ... ok
+test_release_between_timer_samples_respects_hold_and_swipe (test_interactions.GestureTests.test_release_between_timer_samples_respects_hold_and_swipe) ... ok
+test_single_double_triple_exclusive (test_interactions.GestureTests.test_single_double_triple_exclusive) ... ok
+test_spaced_clicks_do_not_merge_when_poll_is_late (test_interactions.GestureTests.test_spaced_clicks_do_not_merge_when_poll_is_late) ... ok
+test_alpha_matches_painted_frame_including_mirror_and_size (test_interactions.InteractionTests.test_alpha_matches_painted_frame_including_mirror_and_size) ... C:\Users\user\Desktop\side projects\husky-havoc\husky_havoc\renderer.py:19: DeprecationWarning: Function: 'QImage.mirrored(bool horizontally, bool vertically) const' is marked as deprecated, please check the documentation for more information.
+  pix = QPixmap.fromImage(pix.toImage().mirrored(True, False))
+ok
+test_capture_loss_releases_hold_but_keeps_completed_click (test_interactions.InteractionTests.test_capture_loss_releases_hold_but_keeps_completed_click) ... ok
+test_chase_is_bounded (test_interactions.InteractionTests.test_chase_is_bounded) ... ok
+test_clicks_sleep_and_stunt_recovery (test_interactions.InteractionTests.test_clicks_sleep_and_stunt_recovery) ... ok
+test_frozen_assets_and_engines_unchanged (test_interactions.InteractionTests.test_frozen_assets_and_engines_unchanged) ... ok
+test_ghost_ignores_clicks_and_pet (test_interactions.InteractionTests.test_ghost_ignores_clicks_and_pet) ... ok
+test_held_offset_release_and_mode_cancel (test_interactions.InteractionTests.test_held_offset_release_and_mode_cancel) ... ok
+test_pet_sleep_and_relationship (test_interactions.InteractionTests.test_pet_sleep_and_relationship) ... ok
+test_proximity_cooldown_and_velocity_triggered_chase (test_interactions.InteractionTests.test_proximity_cooldown_and_velocity_triggered_chase) ... ok
+test_qt_click_events_reach_gesture_controller (test_interactions.InteractionTests.test_qt_click_events_reach_gesture_controller) ... ok
+test_queue_is_bounded_and_land_not_interrupted (test_interactions.InteractionTests.test_queue_is_bounded_and_land_not_interrupted) ... ok
+test_settings_roundtrip_and_main_dialog_preserves_new_preferences (test_interactions.InteractionTests.test_settings_roundtrip_and_main_dialog_preserves_new_preferences) ... ok
+test_auxiliary_close_retains_overlay_and_timer (test_persistence.PersistenceTests.test_auxiliary_close_retains_overlay_and_timer) ... ok
+test_maximized_is_not_fullscreen_and_real_fullscreen_is (test_persistence.PersistenceTests.test_maximized_is_not_fullscreen_and_real_fullscreen_is) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 6.163s
+
+OK

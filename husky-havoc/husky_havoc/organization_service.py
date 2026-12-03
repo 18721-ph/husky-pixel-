@@ -8,7 +8,6 @@ from .shell_layout import ShellLayout
 from .organization import LayoutTransaction,OrganizationSchedule,plan_layout,durable
 from .settings import default_path,save
 from .system_event_router import idle_seconds
-from .transport import Transport,METHODS
 
 # Coordinate API is verified separately. Physical delivery has not passed its
 # acceptance gate, so neither manual nor scheduled requests may bypass it.
@@ -41,7 +40,7 @@ class OrganizationService:
         c=self.c;idle=idle_seconds()
         return c.desktop.native.desktop_visible and c.desktop.screen_on and not (c.hidden or c.paused or c.suppressed or c.desktop.locked or c.interactions.busy or (c.cognition.busy and not self.current)) and idle is not None and idle>8
     @property
-    def owns_position(self):return bool(self.running and self.current and not self.paused and not self.c.cognition.route and self.eligible())
+    def owns_position(self):return False
     def submit(self,name,fn):
         if self.future or self.closed:return False
         self.task=name;self.future=self.pool.submit(fn);return True
@@ -75,41 +74,9 @@ class OrganizationService:
                 self.status=str(error);self.running=False;c.desktop.prop.hide()
                 c.log.warning('organization unavailable/conflict; no automatic recovery')
         dt=min(.3,time.monotonic()-self.last_tick);self.last_tick=time.monotonic()
-        if self.running and not self.future and not self.paused:
-            if c.cognition.route:return
-            if not self.eligible():
-                c.desktop.prop.hide();return
-            remaining=[m for m in self.transaction.data['plan'] if m['id'] not in self.transaction.data['completed']]
-            if not remaining:self.running=False;return
-            if self.current is None:
-                self.current=remaining[0];self.elapsed=0
-                item=next(i for i in self.transaction.data['snapshot']['items'] if i['id']==self.current['id'])
-                if not item.get('image') or not c.desktop.prop.set_icon(base64.b64decode(item['image'])):
-                    self.status='Shell icon bitmap unavailable; paused before mutation';self.running=False;return
-                d=c.desktop.screen.devicePixelRatio()
-                start=tuple(v/d for v in self.current['old']);end=tuple(v/d for v in self.current['target'])
-                method=METHODS[len(self.transaction.data['completed'])%len(METHODS)]
-                if method=='UPRIGHT_CARRY' and 'bipedal' not in c.library.clips:method='MOUTH_DRAG'
-                self.transport=Transport(start,end,c.pet.size,method)
-                # Do not teleport the pet to the item: require a feasible approach.
-                from .navigation import jump,Move
-                first=self.transport.pose(0).pet
-                protection=c.cognition.protection()
-                if not protection.valid(first):self.status='Unsafe approach; paused';self.running=False;return
-                start_pet=(c.pet.x,c.pet.y)
-                approach=jump(start_pet,first,protection)
-                if abs(first[1]-start_pet[1])<3 and protection.clear_segment(start_pet,first):approach=Move('walk',start_pet,first,max(.2,abs(first[0]-start_pet[0])/95))
-                if approach is None:self.status='Item beyond validated reach; paused without moving it';self.running=False;return
-                c.cognition.route=[approach];c.cognition.elapsed=0;c.motion.cancel();return
-            self.elapsed+=dt
-            pose=self.transport.pose(self.elapsed)
-            if not c.cognition.protection().valid(pose.pet):self.status='Transport path blocked; paused';self.running=False;c.desktop.prop.hide();return
-            c.pet.x,c.pet.y=pose.pet;c.pet.facing=pose.facing;c.pet.vx=c.pet.vy=0
-            c.controller.play(pose.action,True);c.pet.action=pose.action
-            c.desktop.prop.move(round(pose.prop[0]-c.desktop.prop.width()/2),round(pose.prop[1]-c.desktop.prop.height()/2));c.desktop.prop.show()
-            c.overlay.place();c.overlay.update()
-            if self.elapsed>=self.transport.duration:
-                monitors=self.monitors();self.submit('commit',lambda:self.transaction.commit_one(monitors))
+        if self.running:
+            self.running=False;c.desktop.prop.hide()
+            self.status='Preview only: unsupported transport removed'
         now=time.monotonic()
         if self.requested and not self.future and not self.running and self.eligible():
             self.requested=False;self.auto_request=True;self.preview()

@@ -1,0 +1,7 @@
+# Locomotion experiments
+
+The previous A–G turning controller comparison was rerun for 120 scenarios per candidate (840 rows), with identical scenario inputs in experiments/turning.csv. Controller G remains the runtime controller; prior methodology, ground-anchor approximations and before/after turning previews remain in ../locomotion-research/.
+
+Protected-region experiments cover three sizes, two directions, five obstacle heights and four frame-rate labels, 120 cases per method. Frame-rate labels repeat the same 120 Hz sampled collision trajectory and are not independent variable-render-rate trials. Linear crossing had median 3.117 s and maximum 3.45 s overlap. Both visibility-graph and ballistic surface candidates had zero sampled overlap in these cases. Median duration was 5.378 s for the geometric route and 4.226 s for the executable ballistic route. These are synthetic fixed rectangular composers, not measured ChatGPT sessions. See protected-region-results.json and experiments/navigation.csv.
+
+48 transport endpoint cases reached the requested virtual endpoint exactly. This proves interpolation registration only, not anatomical anchors, floor support, safe interruption or a convincing illusion. Transport therefore fails release acceptance for actual Shell mutation. The additive stunt has frame/anchor checks, not measured biological joint dynamics or expert animation approval.
